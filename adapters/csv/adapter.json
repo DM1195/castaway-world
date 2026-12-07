@@ -1,0 +1,1 @@
+{"label": "CSV import", "description": "Imports a spreadsheet of past events, for example a year of shipped work or sales.", "run": "node adapters/csv/import.mts /path/to/your-file.csv"}

@@ -1,0 +1,1 @@
+{"label": "JSON files", "description": "Watches a folder; every JSON file of events dropped in it is sent once.", "run": "node adapters/json-file/watch.mts /path/to/your-folder"}

@@ -1,0 +1,12 @@
+.spot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+.spot-pair figure { margin: 0; display: grid; gap: var(--space-xs); font-size: var(--size-label); }
+.spot-svg { width: 100%; height: auto; border: var(--border-input) solid var(--color-navy); background: var(--color-paper); }
+.spot-hit { fill: transparent; cursor: pointer; }
+.spot-mark { fill: none; stroke: var(--color-red); stroke-width: 3; pointer-events: none; }
+.shape-0 { fill: var(--color-navy); }
+.shape-1 { fill: var(--color-mustard); }
+.shape-2 { fill: var(--color-green); }
+.shape-3 { fill: var(--color-red); }
+.shape-4 { fill: var(--color-plum); }
+.shape-5 { fill: var(--color-slate); }
+@media (max-width: 680px) { .spot-pair { grid-template-columns: 1fr; } }

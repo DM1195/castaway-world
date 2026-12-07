@@ -1,0 +1,6 @@
+.pattern-grid { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 56px)); gap: 6px; }
+.pattern-cell { aspect-ratio: 1; padding: 0; border: var(--border-input) solid var(--color-navy); background: var(--color-paper); cursor: pointer; }
+.pattern-cell:disabled { cursor: default; }
+.pattern-cell:global(.on), .pattern-cell:global(.picked) { background: var(--color-navy); }
+.pattern-cell:global(.missed) { border-style: dashed; background: var(--color-mustard-light); }
+.pattern-cell:global(.wrong) { background: var(--color-red); }

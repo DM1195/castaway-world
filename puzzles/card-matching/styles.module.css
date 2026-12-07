@@ -1,0 +1,4 @@
+.memory-grid { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 64px)); gap: 8px; }
+.memory-card { aspect-ratio: 4 / 5; padding: 0; border: var(--border-input) solid var(--color-navy); background: var(--color-navy); color: var(--color-paper); font-family: var(--font-heading); font-size: 28px; font-weight: 800; cursor: pointer; }
+.memory-card:global(.up) { background: var(--color-paper); color: var(--color-navy); }
+.memory-card:global(.done) { background: var(--color-cream); color: var(--color-navy-40); cursor: default; }

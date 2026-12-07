@@ -1,0 +1,342 @@
+[
+ {
+  "id": "bank-ra-light",
+  "topic": "compound words",
+  "difficulty": 1,
+  "cues": [
+   "moon",
+   "flash",
+   "house"
+  ],
+  "link": "light",
+  "also": [],
+  "phrases": [
+   "moonlight",
+   "flashlight",
+   "lighthouse"
+  ]
+ },
+ {
+  "id": "bank-ra-board",
+  "topic": "compound words",
+  "difficulty": 1,
+  "cues": [
+   "key",
+   "black",
+   "skate"
+  ],
+  "link": "board",
+  "also": [],
+  "phrases": [
+   "keyboard",
+   "blackboard",
+   "skateboard"
+  ]
+ },
+ {
+  "id": "bank-ra-work",
+  "topic": "compound words",
+  "difficulty": 2,
+  "cues": [
+   "home",
+   "net",
+   "frame"
+  ],
+  "link": "work",
+  "also": [],
+  "phrases": [
+   "homework",
+   "network",
+   "framework"
+  ]
+ },
+ {
+  "id": "bank-ra-port",
+  "topic": "compound words",
+  "difficulty": 2,
+  "cues": [
+   "air",
+   "sea",
+   "pass"
+  ],
+  "link": "port",
+  "also": [],
+  "phrases": [
+   "airport",
+   "seaport",
+   "passport"
+  ]
+ },
+ {
+  "id": "bank-ra-book",
+  "topic": "compound words",
+  "difficulty": 1,
+  "cues": [
+   "note",
+   "cook",
+   "text"
+  ],
+  "link": "book",
+  "also": [],
+  "phrases": [
+   "notebook",
+   "cookbook",
+   "textbook"
+  ]
+ },
+ {
+  "id": "bank-ra-fly",
+  "topic": "compound words",
+  "difficulty": 3,
+  "cues": [
+   "horse",
+   "dragon",
+   "fire"
+  ],
+  "link": "fly",
+  "also": [],
+  "phrases": [
+   "horsefly",
+   "dragonfly",
+   "firefly"
+  ]
+ },
+ {
+  "id": "bank-ra-ball",
+  "topic": "compound words",
+  "difficulty": 1,
+  "cues": [
+   "snow",
+   "eye",
+   "foot"
+  ],
+  "link": "ball",
+  "also": [],
+  "phrases": [
+   "snowball",
+   "eyeball",
+   "football"
+  ]
+ },
+ {
+  "id": "bank-ra-water",
+  "topic": "compound words",
+  "difficulty": 3,
+  "cues": [
+   "salt",
+   "rain",
+   "break"
+  ],
+  "link": "water",
+  "also": [],
+  "phrases": [
+   "saltwater",
+   "rainwater",
+   "breakwater"
+  ]
+ },
+ {
+  "id": "bank-ra-line",
+  "topic": "compound words",
+  "difficulty": 2,
+  "cues": [
+   "guide",
+   "head",
+   "sky"
+  ],
+  "link": "line",
+  "also": [],
+  "phrases": [
+   "guideline",
+   "headline",
+   "skyline"
+  ]
+ },
+ {
+  "id": "bank-ra-storm",
+  "topic": "compound words",
+  "difficulty": 2,
+  "cues": [
+   "brain",
+   "thunder",
+   "snow"
+  ],
+  "link": "storm",
+  "also": [],
+  "phrases": [
+   "brainstorm",
+   "thunderstorm",
+   "snowstorm"
+  ]
+ },
+ {
+  "id": "bank-ra-shell",
+  "topic": "compound words",
+  "difficulty": 3,
+  "cues": [
+   "egg",
+   "sea",
+   "nut"
+  ],
+  "link": "shell",
+  "also": [],
+  "phrases": [
+   "eggshell",
+   "seashell",
+   "nutshell"
+  ]
+ },
+ {
+  "id": "bank-ra-print",
+  "topic": "compound words",
+  "difficulty": 3,
+  "cues": [
+   "foot",
+   "finger",
+   "blue"
+  ],
+  "link": "print",
+  "also": [],
+  "phrases": [
+   "footprint",
+   "fingerprint",
+   "blueprint"
+  ]
+ },
+ {
+  "id": "bank-ra-mark",
+  "topic": "compound words",
+  "difficulty": 4,
+  "cues": [
+   "book",
+   "land",
+   "birth"
+  ],
+  "link": "mark",
+  "also": [],
+  "phrases": [
+   "bookmark",
+   "landmark",
+   "birthmark"
+  ]
+ },
+ {
+  "id": "bank-ra-ship",
+  "topic": "compound words",
+  "difficulty": 4,
+  "cues": [
+   "friend",
+   "leader",
+   "war"
+  ],
+  "link": "ship",
+  "also": [],
+  "phrases": [
+   "friendship",
+   "leadership",
+   "warship"
+  ]
+ },
+ {
+  "id": "bank-ra-nap",
+  "topic": "compound words",
+  "difficulty": 5,
+  "cues": [
+   "cat",
+   "power",
+   "kid"
+  ],
+  "link": "nap",
+  "also": [],
+  "phrases": [
+   "catnap",
+   "power nap",
+   "kidnap"
+  ]
+ },
+ {
+  "id": "bank-ra-bell",
+  "topic": "compound words",
+  "difficulty": 4,
+  "cues": [
+   "door",
+   "blue",
+   "cow"
+  ],
+  "link": "bell",
+  "also": [],
+  "phrases": [
+   "doorbell",
+   "bluebell",
+   "cowbell"
+  ]
+ },
+ {
+  "id": "bank-ra-fall",
+  "topic": "compound words",
+  "difficulty": 2,
+  "cues": [
+   "water",
+   "rain",
+   "night"
+  ],
+  "link": "fall",
+  "also": [],
+  "phrases": [
+   "waterfall",
+   "rainfall",
+   "nightfall"
+  ]
+ },
+ {
+  "id": "bank-ra-paper",
+  "topic": "compound words",
+  "difficulty": 3,
+  "cues": [
+   "news",
+   "sand",
+   "wall"
+  ],
+  "link": "paper",
+  "also": [],
+  "phrases": [
+   "newspaper",
+   "sandpaper",
+   "wallpaper"
+  ]
+ },
+ {
+  "id": "bank-ra-cake",
+  "topic": "compound words",
+  "difficulty": 4,
+  "cues": [
+   "cup",
+   "pan",
+   "fruit"
+  ],
+  "link": "cake",
+  "also": [],
+  "phrases": [
+   "cupcake",
+   "pancake",
+   "fruitcake"
+  ]
+ },
+ {
+  "id": "bank-ra-house",
+  "topic": "compound words",
+  "difficulty": 5,
+  "cues": [
+   "green",
+   "light",
+   "ware"
+  ],
+  "link": "house",
+  "also": [],
+  "phrases": [
+   "greenhouse",
+   "lighthouse",
+   "warehouse"
+  ]
+ }
+]

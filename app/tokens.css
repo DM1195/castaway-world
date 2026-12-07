@@ -1,0 +1,54 @@
+/* Every look value lives here. Change the look of the whole app in this one file. */
+:root {
+  --color-navy: #1A2741;
+  --color-navy-hover: #2C3D5E;
+  --color-navy-70: rgba(26, 39, 65, 0.70);
+  --color-navy-55: rgba(26, 39, 65, 0.55);
+  --color-navy-40: rgba(26, 39, 65, 0.40);
+  --color-navy-20: rgba(26, 39, 65, 0.20);
+  --color-navy-10: rgba(26, 39, 65, 0.10);
+  --color-navy-06: rgba(26, 39, 65, 0.06);
+  --color-cream: #F2EBDD;
+  --color-cream-dark: #E2D8C6;
+  --color-paper: #FBF8F2;
+  --color-mustard: #D3943B;
+  --color-mustard-light: #E8B05A;
+  --color-mustard-ink: #B8792A;
+  --color-green: #6F8B65;
+  --color-sage-ink: #5A7451;
+  --color-red: #B5573D;
+  --color-slate: #4F6D8F;
+  --color-plum: #8A5A7A;
+  --color-muted: #4E586B;
+
+  --font-heading: var(--font-display), system-ui, sans-serif;
+  --font-text: var(--font-body), system-ui, sans-serif;
+
+  --border-thick: 3px;
+  --border-input: 2px;
+  --border-row: 1px;
+  --radius: 0;
+
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --page-max: 1200px;
+  --page-pad-top: clamp(28px, 4vw, 56px);
+  --page-pad-x: clamp(16px, 4vw, 40px);
+  --page-pad-bottom: 64px;
+  --box-pad: clamp(20px, 2.6vw, 32px);
+  --box-gap: 14px;
+  --tap-min: 44px;
+
+  --size-h1: clamp(44px, 6vw, 72px);
+  --size-box-title: 28px;
+  --size-label: 12px;
+  --size-button: 12px;
+  --size-body: 16px;
+  --tracking-label: 0.2em;
+  --tracking-button: 0.14em;
+  --tracking-tag: 0.1em;
+  --transition-fast: 0.12s;
+}

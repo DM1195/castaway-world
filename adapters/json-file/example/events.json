@@ -1,0 +1,4 @@
+[
+  { "id": "json-learning-2026-11-29", "type": "learning_done", "project": "Code Course", "occurredAt": "2026-11-29T07:30:00Z", "source": "json-file" },
+  { "id": "json-post-2026-11-29", "type": "post_published", "project": "Night Radio", "occurredAt": "2026-11-29T18:00:00Z", "source": "json-file" }
+]

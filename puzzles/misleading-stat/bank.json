@@ -1,0 +1,451 @@
+[
+ {
+  "id": "bank-ms-census-axis",
+  "topic": "cut axis",
+  "difficulty": 2,
+  "passage": "A post shares this chart with the caption: US population exploded in ten years.",
+  "ask": "What makes the chart misleading?",
+  "options": [
+   "The axis starts at 300 million, so a rise of about 7% is drawn as a bar almost four times as tall.",
+   "It leaves out the years before 2010.",
+   "Population should be shown as a line, not as bars.",
+   "The numbers are rounded to one decimal."
+  ],
+  "right": 0,
+  "why": "308.7 to 331.4 million is a rise of about 7%. Because the bars start at 300, they show 8.7 against 31.4, which looks like a near fourfold jump.",
+  "trap": 1,
+  "trapWhy": "The caption is about ten years, so two census years are a fair choice. The trick is how tall the bars are drawn.",
+  "chart": {
+   "kind": "bar",
+   "title": "US population",
+   "x": "Census year",
+   "y": "millions",
+   "yMin": 300,
+   "points": [
+    {
+     "label": "2010",
+     "value": 308.7
+    },
+    {
+     "label": "2020",
+     "value": 331.4
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://www.census.gov/data/tables/time-series/dec/popchange-data-text.html",
+  "checkUrl": "https://en.wikipedia.org/wiki/United_States_census"
+ },
+ {
+  "id": "bank-ms-buildings-axis",
+  "topic": "cut axis",
+  "difficulty": 3,
+  "passage": "A travel site shows this chart with the caption: the Burj Khalifa dwarfs the Shanghai Tower.",
+  "ask": "What makes the chart misleading?",
+  "options": [
+   "It compares only two buildings.",
+   "The axis starts at 600 m, so a building about 31% taller is drawn about 7 times as tall.",
+   "The buildings are in different countries.",
+   "It shows height instead of floor count."
+  ],
+  "right": 1,
+  "why": "828 m against 632 m is about 31% taller. With the axis starting at 600, the bars show 228 against 32, about 7 times.",
+  "trap": 0,
+  "trapWhy": "Comparing two buildings is fine. The cut axis is what blows up the gap.",
+  "chart": {
+   "kind": "bar",
+   "title": "Height of two towers",
+   "x": "Building",
+   "y": "meters",
+   "yMin": 600,
+   "points": [
+    {
+     "label": "Burj Khalifa",
+     "value": 828
+    },
+    {
+     "label": "Shanghai",
+     "value": 632
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+  "checkUrl": "https://www.skyscrapercenter.com/buildings"
+ },
+ {
+  "id": "bank-ms-dentists",
+  "topic": "unknown sample",
+  "difficulty": 1,
+  "passage": "An ad says: our toothpaste is recommended by 4 out of 5 dentists we surveyed.",
+  "ask": "What is the trick?",
+  "options": [
+   "4 out of 5 is only 80%, which is not most.",
+   "Dentists cannot judge toothpaste.",
+   "It does not say how many dentists were surveyed or how they were picked, so it could be 5 hand-picked dentists.",
+   "The ad does not give the price."
+  ],
+  "right": 2,
+  "why": "A share means little without the sample. Five friendly dentists and five thousand random ones give very different evidence.",
+  "trap": 0,
+  "trapWhy": "80% is most. The gap is the unknown size and choice of the sample.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-doubled-risk",
+  "topic": "relative risk",
+  "difficulty": 2,
+  "passage": "A headline says: eating this snack doubles your risk of a rare illness. The study found the risk goes from 1 in 100,000 people to 2 in 100,000.",
+  "ask": "What is the trick?",
+  "options": [
+   "The study is too small to trust.",
+   "Doubling a tiny risk is still tiny: it adds 1 case for every 100,000 people.",
+   "Doubled is wrong: 1 to 2 in 100,000 is a 100% rise.",
+   "The snack might be healthy in other ways."
+  ],
+  "right": 1,
+  "why": "Doubled is true, but the extra risk is 1 in 100,000. The relative change sounds alarming while the absolute change is tiny.",
+  "trap": 2,
+  "trapWhy": "A 100% rise is the same thing as doubling, so the headline's number is right. The trick is leaving out the tiny starting risk.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-average-salary",
+  "topic": "mean and median",
+  "difficulty": 2,
+  "passage": "A startup says: the average salary at our company is $180,000. It has 10 people: the founder earns $1,080,000 and the other nine earn $80,000 each.",
+  "ask": "What is the trick?",
+  "options": [
+   "The founder should not be counted as an employee.",
+   "Salaries should be shown per hour, not per year.",
+   "The math is wrong: the average is lower.",
+   "One huge salary pulls the average up; the typical person earns $80,000, which the median shows."
+  ],
+  "right": 3,
+  "why": "1,080,000 + 9 x 80,000 = 1,800,000, and 1,800,000 / 10 = 180,000, so the average is right. But nine of ten people earn $80,000: the median tells you what a typical person earns.",
+  "trap": 2,
+  "trapWhy": "The average really is $180,000. The trick is using the average when one outlier dominates.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-conversion-points",
+  "topic": "percent and points",
+  "difficulty": 3,
+  "passage": "A report says: our conversion rate grew by 50%! It went from 2% to 3%.",
+  "ask": "What is the trick?",
+  "options": [
+   "A rise from 2% to 3% is a 1% rise, so 50% is false.",
+   "It rose by 1 percentage point; the 50% is the relative change, which sounds much bigger.",
+   "Conversion rates cannot grow by 50%.",
+   "It does not say how many visitors there were."
+  ],
+  "right": 1,
+  "why": "3 is 50% more than 2, so the claim is true. But in points it moved by 1, from 2 in 100 visitors to 3 in 100, which is a small change in plain terms.",
+  "trap": 0,
+  "trapWhy": "50% is a correct relative rise. The rise is 1 percentage point, not 1%, and the trick is letting the big relative number stand alone.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-daylight-cycling",
+  "topic": "missing denominator",
+  "difficulty": 3,
+  "passage": "A city report says: most cycling accidents happen in daylight, so riding at night is safer.",
+  "ask": "What is the trick?",
+  "options": [
+   "Far more people ride in daylight, so more accidents happen then even if each night ride is riskier.",
+   "Accidents at dusk are hard to put in either group.",
+   "Night riders wear lights.",
+   "It does not say which city."
+  ],
+  "right": 0,
+  "why": "Counts of accidents need to be divided by the number of rides. Daylight has most of the rides, so it has most of the accidents.",
+  "trap": 1,
+  "trapWhy": "A few edge cases do not change the picture. The missing piece is how many rides happen at each time.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-coin-window",
+  "topic": "cherry-picked window",
+  "difficulty": 3,
+  "passage": "An ad for a made-up coin shows this chart: up 50% in a month! The same coin started the year at 120.",
+  "ask": "What is the trick?",
+  "options": [
+   "The chart has no grid lines.",
+   "50% is wrong: 40 to 60 is a 20% rise.",
+   "It shows only the last month, the one good stretch in a year in which the price halved.",
+   "Coins should be priced in cents."
+  ],
+  "right": 2,
+  "why": "40 to 60 is a 50% rise, but the coin started the year at 120 and is now at 60, half of where it began. The window hides the fall.",
+  "trap": 1,
+  "trapWhy": "40 to 60 is a rise of 20, which is 50% of 40. The number is right; the window is the trick.",
+  "chart": {
+   "kind": "line",
+   "title": "Price of a coin",
+   "x": "Week",
+   "y": "dollars",
+   "points": [
+    {
+     "label": "Nov 7",
+     "value": 40
+    },
+    {
+     "label": "Nov 14",
+     "value": 45
+    },
+    {
+     "label": "Nov 21",
+     "value": 52
+    },
+    {
+     "label": "Nov 28",
+     "value": 60
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-ms-uneven-years",
+  "topic": "uneven spacing",
+  "difficulty": 4,
+  "passage": "A company shows this chart of its users and says: growth has stalled since 2020.",
+  "ask": "What is the trick?",
+  "options": [
+   "The line should start at zero users.",
+   "Users should be counted per month, not in total.",
+   "It does not say what a user is.",
+   "The points are spaced evenly though the gaps are 10 years then 2 years, so faster yearly growth looks like a stall."
+  ],
+  "right": 3,
+  "why": "From 2000 to 2020 users grew by 1 million a year. From 2020 to 2024 they grew by 1.5 million a year. Drawn with even gaps, the faster recent growth looks flatter.",
+  "trap": 0,
+  "trapWhy": "The line does start at zero here. The trick is in the x axis: unequal time gaps drawn as equal.",
+  "chart": {
+   "kind": "line",
+   "title": "Users of an app",
+   "x": "Year",
+   "y": "million users",
+   "points": [
+    {
+     "label": "2000",
+     "value": 10
+    },
+    {
+     "label": "2010",
+     "value": 20
+    },
+    {
+     "label": "2020",
+     "value": 30
+    },
+    {
+     "label": "2022",
+     "value": 33
+    },
+    {
+     "label": "2024",
+     "value": 36
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-ms-closed-funds",
+  "topic": "survivorship",
+  "difficulty": 4,
+  "passage": "A fund manager says: our 10 funds averaged 12% a year over the last decade. The company started the decade with 25 funds and closed the 15 that did worst.",
+  "ask": "What is the trick?",
+  "options": [
+   "12% a year is too high to be true.",
+   "A decade is too short to judge a fund.",
+   "Closing the worst funds leaves only winners in the average; the 15 closed funds' results are left out.",
+   "It does not say what the funds invest in."
+  ],
+  "right": 2,
+  "why": "An investor who picked a fund ten years ago had a 15 in 25 chance of picking one that was closed. The average of the survivors hides those results.",
+  "trap": 0,
+  "trapWhy": "The number may be true for the survivors. The trick is which funds were counted.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-crime-totals",
+  "topic": "totals and rates",
+  "difficulty": 4,
+  "passage": "A report says: region A had 2,000 crimes last year and region B had 500, so A is more dangerous. Region A has 10 million people and region B has 1 million.",
+  "ask": "What is the trick?",
+  "options": [
+   "Crime reports can be wrong.",
+   "It compares totals, not rates: per person, B has 2.5 times A's rate, because A has ten times the people.",
+   "It should compare the last ten years, not one year.",
+   "A is larger, so it is naturally more dangerous."
+  ],
+  "right": 1,
+  "why": "A: 2,000 crimes per 10 million people is 20 per 100,000. B: 500 per 1 million is 50 per 100,000. B's rate is 2.5 times A's.",
+  "trap": 0,
+  "trapWhy": "Errors in reports could go either way. The trick is comparing totals for regions of very different size.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-clinic-mix",
+  "topic": "mixed groups",
+  "difficulty": 5,
+  "passage": "A ranking says clinic A is better: it cured 80 of 100 patients and clinic B cured 70 of 100. A's patients were 90 mild cases and 10 severe; B's were 30 mild and 70 severe. A cured 86% of its mild cases and 30% of its severe ones; B cured 90% and 61%.",
+  "ask": "What is the trick?",
+  "options": [
+   "100 patients each is too few to compare.",
+   "Clinic B treats more patients than clinic A.",
+   "Mild cases should not be counted.",
+   "B does better with both mild and severe cases; A's total looks better only because it treated far more easy cases."
+  ],
+  "right": 3,
+  "why": "Compare like with like: B wins with mild cases (90% to 86%) and with severe ones (61% to 30%). A's overall number is high because 90 of its 100 patients were mild.",
+  "trap": 0,
+  "trapWhy": "Small groups add noise, but the split is the real story: B is better in each group.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-praise-coach",
+  "topic": "regression to the mean",
+  "difficulty": 5,
+  "passage": "After the first game, a coach praised the 5 players who scored worst. In game two, all 5 scored better. The coach says: praise works.",
+  "ask": "What is the trick?",
+  "options": [
+   "Five players are too few to learn from.",
+   "Players picked for their worst game would likely do better next time anyway, because one bad game is partly bad luck.",
+   "The coach should have praised everyone.",
+   "Game two was against a different team."
+  ],
+  "right": 1,
+  "why": "Extreme results tend to be followed by more ordinary ones. Picking the worst scorers almost guarantees they improve, praise or no praise.",
+  "trap": 0,
+  "trapWhy": "A larger group would show the same pattern. The trick is picking players for an extreme result and then crediting the bounce back.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-stretched-axis",
+  "topic": "stretched axis",
+  "difficulty": 2,
+  "passage": "A company shows this chart in its annual report and says: complaints stayed flat this quarter.",
+  "ask": "What is the trick?",
+  "options": [
+   "It shows only three months.",
+   "Complaints should be shown as a line.",
+   "The axis runs to 1,000, so a jump from 55 to 95, almost double, looks like nothing.",
+   "It does not say what a complaint is."
+  ],
+  "right": 2,
+  "why": "On an axis up to 1,000, every bar is short and the March jump is hard to see. 95 is about 1.7 times 55.",
+  "trap": 0,
+  "trapWhy": "A quarter is three months, so three bars are right. The trick is the oversized axis.",
+  "chart": {
+   "kind": "bar",
+   "title": "Customer complaints",
+   "x": "Month",
+   "y": "complaints",
+   "yMax": 1000,
+   "points": [
+    {
+     "label": "Jan",
+     "value": 50
+    },
+    {
+     "label": "Feb",
+     "value": 55
+    },
+    {
+     "label": "Mar",
+     "value": 95
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-ms-running-total",
+  "topic": "running totals",
+  "difficulty": 3,
+  "passage": "A start-up shows this chart to investors and says: sign-ups keep climbing every month.",
+  "ask": "What is the trick?",
+  "options": [
+   "The chart should start at zero.",
+   "It is a running total, which can only go up; new sign-ups per month have fallen from 300 to 100 since month four.",
+   "Six months is too short to judge.",
+   "It does not say where the sign-ups came from."
+  ],
+  "right": 1,
+  "why": "New sign-ups each month are 100, 200, 300, 300, 200 and 100: the gaps between points. The total climbs while the monthly number falls.",
+  "trap": 2,
+  "trapWhy": "Six months is enough to see the monthly numbers fall. The trick is showing a total that cannot go down.",
+  "chart": {
+   "kind": "line",
+   "title": "Total sign-ups since launch",
+   "x": "Month",
+   "y": "sign-ups",
+   "points": [
+    {
+     "label": "M1",
+     "value": 100
+    },
+    {
+     "label": "M2",
+     "value": 300
+    },
+    {
+     "label": "M3",
+     "value": 600
+    },
+    {
+     "label": "M4",
+     "value": 900
+    },
+    {
+     "label": "M5",
+     "value": 1100
+    },
+    {
+     "label": "M6",
+     "value": 1200
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-ms-up-to",
+  "topic": "up to",
+  "difficulty": 1,
+  "passage": "A shop window says: save up to 70% on everything in the sale! One item in the sale is 70% off; every other item is 10% off.",
+  "ask": "What is the trick?",
+  "options": [
+   "70% off is too big a discount to be real.",
+   "Up to only promises the biggest discount on any one item; almost everything is just 10% off.",
+   "Sales should last a set number of days.",
+   "It does not say the original prices."
+  ],
+  "right": 1,
+  "why": "Up to 70% is true because of one item. The number on the sign is the exception, not what you will usually get.",
+  "trap": 0,
+  "trapWhy": "The 70% is real for that one item. The trick is putting the exception on the sign.",
+  "real": false
+ },
+ {
+  "id": "bank-ms-tiny-base",
+  "topic": "small numbers",
+  "difficulty": 2,
+  "passage": "A new café says: sales up 300% this week! It sold 4 coffees last week and 16 this week.",
+  "ask": "What is the trick?",
+  "options": [
+   "The math is wrong: 4 to 16 is a 400% rise.",
+   "A big percent on a tiny starting number means little: it is 12 more coffees.",
+   "Coffee sales change with the weather.",
+   "It should give sales in dollars."
+  ],
+  "right": 1,
+  "why": "16 is 4 times 4, a rise of 12, which is 300% of 4. The percent is right but it comes from a tiny base.",
+  "trap": 0,
+  "trapWhy": "16 is 400% of 4, but the rise is 300%. The number is right; the tiny base is the trick.",
+  "real": false
+ }
+]

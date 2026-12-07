@@ -1,0 +1,818 @@
+[
+ {
+  "id": "bank-wg-planets-metals",
+  "topic": "categories",
+  "difficulty": 1,
+  "groups": [
+   {
+    "name": "Planets",
+    "words": [
+     "Venus",
+     "Saturn",
+     "Jupiter",
+     "Neptune"
+    ]
+   },
+   {
+    "name": "Metals",
+    "words": [
+     "iron",
+     "copper",
+     "zinc",
+     "mercury"
+    ]
+   },
+   {
+    "name": "Dog breeds",
+    "words": [
+     "poodle",
+     "beagle",
+     "boxer",
+     "pug"
+    ]
+   },
+   {
+    "name": "Trees",
+    "words": [
+     "oak",
+     "ash",
+     "elm",
+     "pine"
+    ]
+   }
+  ],
+  "herring": "Mercury is a planet as well as a metal, but the planets already have four without it, so it goes with the metals.",
+  "alsoFits": [
+   {
+    "word": "mercury",
+    "group": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-kitchen-weather",
+  "topic": "categories",
+  "difficulty": 1,
+  "groups": [
+   {
+    "name": "Kitchen tools",
+    "words": [
+     "whisk",
+     "ladle",
+     "grater",
+     "spatula"
+    ]
+   },
+   {
+    "name": "Weather",
+    "words": [
+     "hail",
+     "sleet",
+     "fog",
+     "drizzle"
+    ]
+   },
+   {
+    "name": "Birds",
+    "words": [
+     "robin",
+     "crow",
+     "finch",
+     "swallow"
+    ]
+   },
+   {
+    "name": "Instruments",
+    "words": [
+     "violin",
+     "cello",
+     "flute",
+     "oboe"
+    ]
+   }
+  ],
+  "herring": "Swallow is also a verb, which can make it look like the odd one out, but here it is a bird.",
+  "alsoFits": []
+ },
+ {
+  "id": "bank-wg-animals",
+  "topic": "categories",
+  "difficulty": 1,
+  "groups": [
+   {
+    "name": "Farm animals",
+    "words": [
+     "cow",
+     "pig",
+     "goat",
+     "sheep"
+    ]
+   },
+   {
+    "name": "Wild cats",
+    "words": [
+     "lion",
+     "tiger",
+     "lynx",
+     "puma"
+    ]
+   },
+   {
+    "name": "Sea animals",
+    "words": [
+     "shark",
+     "whale",
+     "squid",
+     "octopus"
+    ]
+   },
+   {
+    "name": "Reptiles",
+    "words": [
+     "lizard",
+     "snake",
+     "gecko",
+     "iguana"
+    ]
+   }
+  ],
+  "herring": "No trap in this one: every word belongs to one group only. Start with the wild cats.",
+  "alsoFits": []
+ },
+ {
+  "id": "bank-wg-dances-sauces",
+  "topic": "categories",
+  "difficulty": 2,
+  "groups": [
+   {
+    "name": "Shades of blue",
+    "words": [
+     "navy",
+     "teal",
+     "cobalt",
+     "azure"
+    ]
+   },
+   {
+    "name": "Pasta",
+    "words": [
+     "penne",
+     "fusilli",
+     "orzo",
+     "rigatoni"
+    ]
+   },
+   {
+    "name": "Dances",
+    "words": [
+     "tango",
+     "waltz",
+     "polka",
+     "salsa"
+    ]
+   },
+   {
+    "name": "Sauces",
+    "words": [
+     "pesto",
+     "gravy",
+     "ketchup",
+     "aioli"
+    ]
+   }
+  ],
+  "herring": "Salsa is a sauce as well as a dance, but the sauces have four without it, so it is a dance here.",
+  "alsoFits": [
+   {
+    "word": "salsa",
+    "group": 3
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-cards-ships",
+  "topic": "categories",
+  "difficulty": 2,
+  "groups": [
+   {
+    "name": "Card games",
+    "words": [
+     "poker",
+     "bridge",
+     "rummy",
+     "snap"
+    ]
+   },
+   {
+    "name": "Parts of a ship",
+    "words": [
+     "deck",
+     "hull",
+     "mast",
+     "keel"
+    ]
+   },
+   {
+    "name": "Coffee drinks",
+    "words": [
+     "latte",
+     "mocha",
+     "espresso",
+     "cortado"
+    ]
+   },
+   {
+    "name": "Joints of the body",
+    "words": [
+     "knee",
+     "elbow",
+     "wrist",
+     "ankle"
+    ]
+   }
+  ],
+  "herring": "Deck sounds like cards, but a deck is not a game. Bridge is a card game and also part of a ship; the ship already has deck, hull, mast and keel.",
+  "alsoFits": [
+   {
+    "word": "bridge",
+    "group": 1
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-pizza-music",
+  "topic": "categories",
+  "difficulty": 2,
+  "groups": [
+   {
+    "name": "Italian words for tempo or volume in music",
+    "words": [
+     "forte",
+     "allegro",
+     "largo",
+     "presto"
+    ]
+   },
+   {
+    "name": "Instruments",
+    "words": [
+     "violin",
+     "trumpet",
+     "drum",
+     "piano"
+    ]
+   },
+   {
+    "name": "Pizza toppings",
+    "words": [
+     "olive",
+     "ham",
+     "mushroom",
+     "anchovy"
+    ]
+   },
+   {
+    "name": "Spices",
+    "words": [
+     "cumin",
+     "nutmeg",
+     "clove",
+     "pepper"
+    ]
+   }
+  ],
+  "herring": "Piano also means soft in music, and pepper is a pizza topping, but those groups have four without them.",
+  "alsoFits": [
+   {
+    "word": "piano",
+    "group": 0
+   },
+   {
+    "word": "pepper",
+    "group": 2
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-things-with",
+  "topic": "things that have",
+  "difficulty": 3,
+  "groups": [
+   {
+    "name": "Have keys",
+    "words": [
+     "piano",
+     "lock",
+     "map",
+     "keyboard"
+    ]
+   },
+   {
+    "name": "___ball",
+    "words": [
+     "basket",
+     "snow",
+     "foot",
+     "eye"
+    ]
+   },
+   {
+    "name": "Have shells",
+    "words": [
+     "egg",
+     "snail",
+     "nut",
+     "turtle"
+    ]
+   },
+   {
+    "name": "Have necks",
+    "words": [
+     "bottle",
+     "guitar",
+     "giraffe",
+     "shirt"
+    ]
+   }
+  ],
+  "herring": "A turtle has a neck and a guitar has tuning keys, but the necks and keys groups are full without them, so the turtle goes with the shells.",
+  "alsoFits": [
+   {
+    "word": "turtle",
+    "group": 3
+   },
+   {
+    "word": "guitar",
+    "group": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-chess-cards",
+  "topic": "double meanings",
+  "difficulty": 3,
+  "groups": [
+   {
+    "name": "Units of time",
+    "words": [
+     "second",
+     "hour",
+     "decade",
+     "century"
+    ]
+   },
+   {
+    "name": "Words for small",
+    "words": [
+     "tiny",
+     "wee",
+     "slight",
+     "minute"
+    ]
+   },
+   {
+    "name": "Chess pieces",
+    "words": [
+     "bishop",
+     "rook",
+     "knight",
+     "pawn"
+    ]
+   },
+   {
+    "name": "Playing card ranks",
+    "words": [
+     "jack",
+     "ace",
+     "king",
+     "queen"
+    ]
+   }
+  ],
+  "herring": "King and queen are chess pieces too, and minute is a unit of time, but the chess and time groups are full without them.",
+  "alsoFits": [
+   {
+    "word": "king",
+    "group": 2
+   },
+   {
+    "word": "queen",
+    "group": 2
+   },
+   {
+    "word": "minute",
+    "group": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-compound-light",
+  "topic": "compound words",
+  "difficulty": 3,
+  "groups": [
+   {
+    "name": "___fly",
+    "words": [
+     "butter",
+     "dragon",
+     "fire",
+     "house"
+    ]
+   },
+   {
+    "name": "___light",
+    "words": [
+     "moon",
+     "flash",
+     "spot",
+     "sun"
+    ]
+   },
+   {
+    "name": "___work",
+    "words": [
+     "home",
+     "net",
+     "frame",
+     "team"
+    ]
+   },
+   {
+    "name": "___ship",
+    "words": [
+     "friend",
+     "war",
+     "leader",
+     "owner"
+    ]
+   }
+  ],
+  "herring": "Fire also makes firelight and firework, and house makes housework, but the light and work groups are full without them.",
+  "alsoFits": [
+   {
+    "word": "fire",
+    "group": 1
+   },
+   {
+    "word": "fire",
+    "group": 2
+   },
+   {
+    "word": "house",
+    "group": 2
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-palindromes",
+  "topic": "word shapes",
+  "difficulty": 3,
+  "groups": [
+   {
+    "name": "Read the same backwards",
+    "words": [
+     "level",
+     "radar",
+     "civic",
+     "kayak"
+    ]
+   },
+   {
+    "name": "Boats",
+    "words": [
+     "canoe",
+     "yacht",
+     "ferry",
+     "raft"
+    ]
+   },
+   {
+    "name": "Tools",
+    "words": [
+     "hammer",
+     "wrench",
+     "chisel",
+     "pliers"
+    ]
+   },
+   {
+    "name": "Words for a boss",
+    "words": [
+     "chief",
+     "head",
+     "captain",
+     "leader"
+    ]
+   }
+  ],
+  "herring": "A kayak is a boat and a level is a tool, but those groups have four without them. Both read the same backwards.",
+  "alsoFits": [
+   {
+    "word": "kayak",
+    "group": 1
+   },
+   {
+    "word": "level",
+    "group": 2
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-needles-pedals",
+  "topic": "things that have",
+  "difficulty": 4,
+  "groups": [
+   {
+    "name": "Have needles",
+    "words": [
+     "pine",
+     "compass",
+     "cactus",
+     "syringe"
+    ]
+   },
+   {
+    "name": "Have scales",
+    "words": [
+     "map",
+     "piano",
+     "fish",
+     "snake"
+    ]
+   },
+   {
+    "name": "Have pedals",
+    "words": [
+     "bike",
+     "car",
+     "organ",
+     "harp"
+    ]
+   },
+   {
+    "name": "Have rings",
+    "words": [
+     "tree",
+     "Saturn",
+     "onion",
+     "circus"
+    ]
+   }
+  ],
+  "herring": "A piano has pedals and a pine has rings, but those groups are full without them: the piano's scales and the pine's needles are where they belong.",
+  "alsoFits": [
+   {
+    "word": "piano",
+    "group": 2
+   },
+   {
+    "word": "pine",
+    "group": 3
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-greek-letters",
+  "topic": "double meanings",
+  "difficulty": 4,
+  "groups": [
+   {
+    "name": "Greek letters",
+    "words": [
+     "alpha",
+     "beta",
+     "delta",
+     "sigma"
+    ]
+   },
+   {
+    "name": "Landforms",
+    "words": [
+     "valley",
+     "canyon",
+     "mesa",
+     "fjord"
+    ]
+   },
+   {
+    "name": "Stages of a product",
+    "words": [
+     "prototype",
+     "pilot",
+     "release",
+     "launch"
+    ]
+   },
+   {
+    "name": "Boats",
+    "words": [
+     "canoe",
+     "kayak",
+     "ferry",
+     "yacht"
+    ]
+   }
+  ],
+  "herring": "A delta is a landform, alpha and beta are product stages, and a launch is a kind of boat, but the Greek letters need all four of their words, and landforms and boats have four without them, which leaves launch with the product stages.",
+  "alsoFits": [
+   {
+    "word": "delta",
+    "group": 1
+   },
+   {
+    "word": "alpha",
+    "group": 2
+   },
+   {
+    "word": "beta",
+    "group": 2
+   },
+   {
+    "word": "launch",
+    "group": 3
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-add-s",
+  "topic": "word play",
+  "difficulty": 4,
+  "groups": [
+   {
+    "name": "Add S at the front for a new word",
+    "words": [
+     "mile",
+     "cold",
+     "wing",
+     "hip"
+    ]
+   },
+   {
+    "name": "Fruit",
+    "words": [
+     "plum",
+     "fig",
+     "date",
+     "lime"
+    ]
+   },
+   {
+    "name": "Parts of your body",
+    "words": [
+     "arm",
+     "leg",
+     "chin",
+     "knee"
+    ]
+   },
+   {
+    "name": "Tools",
+    "words": [
+     "saw",
+     "drill",
+     "file",
+     "axe"
+    ]
+   }
+  ],
+  "herring": "Hip is a body part and lime makes slime with an S, but the body group is full without hip, which leaves lime with the fruit.",
+  "alsoFits": [
+   {
+    "word": "hip",
+    "group": 2
+   },
+   {
+    "word": "lime",
+    "group": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-letter-sounds",
+  "topic": "sounds",
+  "difficulty": 5,
+  "groups": [
+   {
+    "name": "Sound like a letter",
+    "words": [
+     "queue",
+     "why",
+     "tea",
+     "you"
+    ]
+   },
+   {
+    "name": "Birds",
+    "words": [
+     "jay",
+     "owl",
+     "hawk",
+     "wren"
+    ]
+   },
+   {
+    "name": "Insects",
+    "words": [
+     "bee",
+     "ant",
+     "moth",
+     "wasp"
+    ]
+   },
+   {
+    "name": "Vegetables",
+    "words": [
+     "pea",
+     "leek",
+     "kale",
+     "okra"
+    ]
+   }
+  ],
+  "herring": "Jay, bee and pea also sound like letters, but each is needed to make four in its own group.",
+  "alsoFits": [
+   {
+    "word": "jay",
+    "group": 0
+   },
+   {
+    "word": "bee",
+    "group": 0
+   },
+   {
+    "word": "pea",
+    "group": 0
+   }
+  ]
+ },
+ {
+  "id": "bank-wg-compound-snow",
+  "topic": "compound words",
+  "difficulty": 5,
+  "groups": [
+   {
+    "name": "___board",
+    "words": [
+     "dash",
+     "card",
+     "clip",
+     "surf"
+    ]
+   },
+   {
+    "name": "___ball",
+    "words": [
+     "eye",
+     "meat",
+     "base",
+     "golf"
+    ]
+   },
+   {
+    "name": "___storm",
+    "words": [
+     "brain",
+     "thunder",
+     "sand",
+     "hail"
+    ]
+   },
+   {
+    "name": "___fall",
+    "words": [
+     "night",
+     "water",
+     "land",
+     "snow"
+    ]
+   }
+  ],
+  "herring": "Snow goes with all four endings, base also makes baseboard, and water and sand make waterboard and sandboard. Only the fall group is short a word, so snow goes there.",
+  "alsoFits": [
+   {
+    "word": "snow",
+    "group": 0
+   },
+   {
+    "word": "snow",
+    "group": 1
+   },
+   {
+    "word": "snow",
+    "group": 2
+   },
+   {
+    "word": "base",
+    "group": 0
+   },
+   {
+    "word": "water",
+    "group": 0
+   },
+   {
+    "word": "sand",
+    "group": 0
+   }
+  ]
+ }
+]

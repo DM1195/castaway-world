@@ -1,0 +1,7 @@
+.order-list { margin: 0; padding-left: 22px; display: grid; gap: var(--space-xs); }
+.order-item { display: flex; align-items: center; gap: var(--space-sm); }
+.order-item > span { flex: 1; font-weight: 600; }
+.river { display: grid; grid-template-columns: 1fr 64px 1fr; gap: var(--space-sm); align-items: stretch; }
+.river-bank { display: grid; align-content: start; gap: var(--space-xs); min-height: 160px; padding: var(--space-sm); border: var(--border-input) solid var(--color-navy); }
+.river-water { display: grid; place-items: center; align-content: center; background: var(--color-navy-10); font-weight: 700; }
+@media (max-width: 680px) { .river { grid-template-columns: 1fr 40px 1fr; } }

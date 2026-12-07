@@ -1,0 +1,1 @@
+{"label": "Webhook", "description": "Any tool that can send a web request posts events: Zapier, Make, n8n, or your own script.", "run": "POST this world's /api/events with the header Authorization: Bearer <your key>"}

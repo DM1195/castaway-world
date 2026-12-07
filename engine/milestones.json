@@ -1,0 +1,12 @@
+{
+  "beacons": [
+    { "id": "first-ship", "title": "First thing shipped", "rule": { "kind": "count", "type": "shipped", "count": 1 } },
+    { "id": "first-client", "title": "First paid client", "rule": { "kind": "count", "type": "sale_or_client", "count": 1 } },
+    { "id": "tasks-100", "title": "100 tasks done", "rule": { "kind": "count", "type": "task_done", "count": 100 } },
+    { "id": "outreach-100", "title": "100 outreach messages", "rule": { "kind": "count", "type": "outreach_sent", "count": 100 } },
+    { "id": "posts-25", "title": "25 posts published", "rule": { "kind": "count", "type": "post_published", "count": 25 } },
+    { "id": "articles-10", "title": "10 articles written", "rule": { "kind": "count", "type": "article_written", "count": 10 } },
+    { "id": "ship-and-sell", "title": "Shipped and sold on one day", "hidden": true, "rule": { "kind": "sameDay", "types": ["shipped", "sale_or_client"] } },
+    { "id": "write-and-post", "title": "Wrote and published on one day", "hidden": true, "rule": { "kind": "sameDay", "types": ["article_written", "post_published"] } }
+  ]
+}

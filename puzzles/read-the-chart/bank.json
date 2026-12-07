@@ -1,0 +1,856 @@
+[
+ {
+  "id": "bank-rc-planet-width-mercury",
+  "topic": "ratios",
+  "difficulty": 1,
+  "passage": "",
+  "ask": "About how many times wider than Mercury is Earth?",
+  "options": [
+   "About 1.9 times",
+   "About 2.6 times",
+   "About 3.5 times",
+   "About 7.9 times"
+  ],
+  "right": 1,
+  "why": "Earth is 12,756 km wide and Mercury 4,879 km. 12,756 / 4,879 is about 2.6.",
+  "trap": 3,
+  "trapWhy": "7,877 km is the difference in width. How many times wider is a ratio: divide, do not subtract.",
+  "chart": {
+   "kind": "bar",
+   "title": "Diameter of the inner planets",
+   "x": "Planet",
+   "y": "km",
+   "points": [
+    {
+     "label": "Mercury",
+     "value": 4879
+    },
+    {
+     "label": "Venus",
+     "value": 12104
+    },
+    {
+     "label": "Earth",
+     "value": 12756
+    },
+    {
+     "label": "Mars",
+     "value": 6792
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "checkUrl": "https://en.wikipedia.org/wiki/List_of_Solar_System_objects_by_size"
+ },
+ {
+  "id": "bank-rc-planet-width-mars",
+  "topic": "ratios",
+  "difficulty": 1,
+  "passage": "",
+  "ask": "Mars is about what fraction of Earth's width?",
+  "options": [
+   "About a quarter",
+   "About a third",
+   "About half",
+   "About two thirds"
+  ],
+  "right": 2,
+  "why": "Mars is 6,792 km wide and Earth 12,756 km. 6,792 / 12,756 is about 0.53, so about half.",
+  "trap": 1,
+  "trapWhy": "About a third is close to Mercury against Earth (4,879 of 12,756 km). Check that you read the Mars bar.",
+  "chart": {
+   "kind": "bar",
+   "title": "Diameter of the inner planets",
+   "x": "Planet",
+   "y": "km",
+   "points": [
+    {
+     "label": "Mercury",
+     "value": 4879
+    },
+    {
+     "label": "Venus",
+     "value": 12104
+    },
+    {
+     "label": "Earth",
+     "value": 12756
+    },
+    {
+     "label": "Mars",
+     "value": 6792
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "checkUrl": "https://en.wikipedia.org/wiki/List_of_Solar_System_objects_by_size"
+ },
+ {
+  "id": "bank-rc-outer-orbits",
+  "topic": "ratios",
+  "difficulty": 3,
+  "passage": "",
+  "ask": "Neptune takes about how many times as long as Jupiter to go once around the Sun?",
+  "options": [
+   "About 2.5 times",
+   "About 7 times",
+   "About 14 times",
+   "About 55 times"
+  ],
+  "right": 2,
+  "why": "Neptune takes 59,800 days and Jupiter 4,331. 59,800 / 4,331 is about 13.8, so about 14 times.",
+  "trap": 3,
+  "trapWhy": "55,469 days is the gap between the two bars, not how many times longer one is than the other.",
+  "chart": {
+   "kind": "bar",
+   "title": "Time to orbit the Sun once",
+   "x": "Planet",
+   "y": "Earth days",
+   "points": [
+    {
+     "label": "Jupiter",
+     "value": 4331
+    },
+    {
+     "label": "Saturn",
+     "value": 10747
+    },
+    {
+     "label": "Uranus",
+     "value": 30589
+    },
+    {
+     "label": "Neptune",
+     "value": 59800
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+  "checkUrl": "https://en.wikipedia.org/wiki/Orbital_period"
+ },
+ {
+  "id": "bank-rc-mountains",
+  "topic": "differences",
+  "difficulty": 2,
+  "passage": "",
+  "ask": "How much higher is Mount Everest than Makalu?",
+  "options": [
+   "238 m",
+   "333 m",
+   "364 m",
+   "1,364 m"
+  ],
+  "right": 2,
+  "why": "Everest is 8,849 m and Makalu 8,485 m. 8,849 - 8,485 = 364 m.",
+  "trap": 0,
+  "trapWhy": "238 m is Everest's lead over K2, the second bar, not over Makalu, the last one.",
+  "chart": {
+   "kind": "bar",
+   "title": "The five highest mountains",
+   "x": "Mountain",
+   "y": "meters",
+   "points": [
+    {
+     "label": "Everest",
+     "value": 8849
+    },
+    {
+     "label": "K2",
+     "value": 8611
+    },
+    {
+     "label": "Kangchenjun.",
+     "value": 8586
+    },
+    {
+     "label": "Lhotse",
+     "value": 8516
+    },
+    {
+     "label": "Makalu",
+     "value": 8485
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+  "checkUrl": "https://www.worldatlas.com/mountains/10-highest-mountains-in-the-world.html"
+ },
+ {
+  "id": "bank-rc-tallest-buildings",
+  "topic": "percent",
+  "difficulty": 3,
+  "passage": "",
+  "ask": "The Burj Khalifa is about what percent taller than the Shanghai Tower?",
+  "options": [
+   "About 24%",
+   "About 31%",
+   "About 131%",
+   "About 196%"
+  ],
+  "right": 1,
+  "why": "828 - 632 = 196 m taller. As a share of the Shanghai Tower's height: 196 / 632 is about 31%.",
+  "trap": 0,
+  "trapWhy": "24% is 196 / 828: it divides by the Burj Khalifa. Percent taller than the Shanghai Tower divides by the Shanghai Tower.",
+  "chart": {
+   "kind": "bar",
+   "title": "The five tallest buildings",
+   "x": "Building",
+   "y": "meters",
+   "points": [
+    {
+     "label": "Burj Khalifa",
+     "value": 828
+    },
+    {
+     "label": "Merdeka 118",
+     "value": 679
+    },
+    {
+     "label": "Shanghai",
+     "value": 632
+    },
+    {
+     "label": "Clock Tower",
+     "value": 601
+    },
+    {
+     "label": "Ping An",
+     "value": 599
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+  "checkUrl": "https://www.skyscrapercenter.com/buildings"
+ },
+ {
+  "id": "bank-rc-census-decade",
+  "topic": "differences",
+  "difficulty": 4,
+  "passage": "",
+  "ask": "In which decade did the US population grow by the most people?",
+  "options": [
+   "1950 to 1960",
+   "1990 to 2000",
+   "2000 to 2010",
+   "2010 to 2020"
+  ],
+  "right": 1,
+  "why": "1990 to 2000 added 32.7 million (248.7 to 281.4). The next biggest, 1950 to 1960, added 28.0 million.",
+  "trap": 0,
+  "trapWhy": "1950 to 1960 added 28.0 million, a lot but less than the 32.7 million of 1990 to 2000. Subtract each pair instead of judging slopes by eye.",
+  "chart": {
+   "kind": "line",
+   "title": "US population at each census",
+   "x": "Census year",
+   "y": "millions",
+   "points": [
+    {
+     "label": "1950",
+     "value": 151.3
+    },
+    {
+     "label": "1960",
+     "value": 179.3
+    },
+    {
+     "label": "1970",
+     "value": 203.2
+    },
+    {
+     "label": "1980",
+     "value": 226.5
+    },
+    {
+     "label": "1990",
+     "value": 248.7
+    },
+    {
+     "label": "2000",
+     "value": 281.4
+    },
+    {
+     "label": "2010",
+     "value": 308.7
+    },
+    {
+     "label": "2020",
+     "value": 331.4
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://www.census.gov/data/tables/time-series/dec/popchange-data-text.html",
+  "checkUrl": "https://en.wikipedia.org/wiki/United_States_census"
+ },
+ {
+  "id": "bank-rc-census-growth",
+  "topic": "percent",
+  "difficulty": 5,
+  "passage": "",
+  "ask": "By about what percent did the US population grow from 2010 to 2020?",
+  "options": [
+   "About 6.8%",
+   "About 7.4%",
+   "About 10%",
+   "About 22.7%"
+  ],
+  "right": 1,
+  "why": "331.4 - 308.7 = 22.7 million. Growth is measured from the start: 22.7 / 308.7 is about 7.4%.",
+  "trap": 0,
+  "trapWhy": "6.8% is 22.7 / 331.4: it divides by the end value. Percent growth divides by the starting value.",
+  "chart": {
+   "kind": "line",
+   "title": "US population at each census",
+   "x": "Census year",
+   "y": "millions",
+   "points": [
+    {
+     "label": "1950",
+     "value": 151.3
+    },
+    {
+     "label": "1960",
+     "value": 179.3
+    },
+    {
+     "label": "1970",
+     "value": 203.2
+    },
+    {
+     "label": "1980",
+     "value": 226.5
+    },
+    {
+     "label": "1990",
+     "value": 248.7
+    },
+    {
+     "label": "2000",
+     "value": 281.4
+    },
+    {
+     "label": "2010",
+     "value": 308.7
+    },
+    {
+     "label": "2020",
+     "value": 331.4
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://www.census.gov/data/tables/time-series/dec/popchange-data-text.html",
+  "checkUrl": "https://en.wikipedia.org/wiki/United_States_census"
+ },
+ {
+  "id": "bank-rc-billions-first",
+  "topic": "differences",
+  "difficulty": 2,
+  "passage": "",
+  "ask": "How many years did it take the world to go from 1 billion people to 2 billion?",
+  "options": [
+   "23",
+   "33",
+   "123",
+   "218"
+  ],
+  "right": 2,
+  "why": "1 billion in 1804, 2 billion in 1927. 1927 - 1804 = 123 years.",
+  "trap": 1,
+  "trapWhy": "33 years is the next step, from 2 billion (1927) to 3 billion (1960).",
+  "chart": {
+   "kind": "line",
+   "title": "Year the world reached each billion people",
+   "x": "World population",
+   "y": "year",
+   "yFormat": "year",
+   "yMin": 1800,
+   "yMax": 2040,
+   "points": [
+    {
+     "label": "1 bn",
+     "value": 1804
+    },
+    {
+     "label": "2 bn",
+     "value": 1927
+    },
+    {
+     "label": "3 bn",
+     "value": 1960
+    },
+    {
+     "label": "4 bn",
+     "value": 1974
+    },
+    {
+     "label": "5 bn",
+     "value": 1987
+    },
+    {
+     "label": "6 bn",
+     "value": 1999
+    },
+    {
+     "label": "7 bn",
+     "value": 2011
+    },
+    {
+     "label": "8 bn",
+     "value": 2022
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://en.wikipedia.org/wiki/World_population",
+  "checkUrl": "https://www.worldometers.info/world-population/world-population-by-year/"
+ },
+ {
+  "id": "bank-rc-billions-third",
+  "topic": "differences",
+  "difficulty": 3,
+  "passage": "",
+  "ask": "How many years did it take the world to go from 2 billion people to 3 billion?",
+  "options": [
+   "13",
+   "14",
+   "33",
+   "123"
+  ],
+  "right": 2,
+  "why": "2 billion in 1927, 3 billion in 1960. 1960 - 1927 = 33 years.",
+  "trap": 1,
+  "trapWhy": "14 years is the step after, from 3 billion (1960) to 4 billion (1974).",
+  "chart": {
+   "kind": "line",
+   "title": "Year the world reached each billion people",
+   "x": "World population",
+   "y": "year",
+   "yFormat": "year",
+   "yMin": 1800,
+   "yMax": 2040,
+   "points": [
+    {
+     "label": "1 bn",
+     "value": 1804
+    },
+    {
+     "label": "2 bn",
+     "value": 1927
+    },
+    {
+     "label": "3 bn",
+     "value": 1960
+    },
+    {
+     "label": "4 bn",
+     "value": 1974
+    },
+    {
+     "label": "5 bn",
+     "value": 1987
+    },
+    {
+     "label": "6 bn",
+     "value": 1999
+    },
+    {
+     "label": "7 bn",
+     "value": 2011
+    },
+    {
+     "label": "8 bn",
+     "value": 2022
+    }
+   ]
+  },
+  "real": true,
+  "sourceUrl": "https://en.wikipedia.org/wiki/World_population",
+  "checkUrl": "https://www.worldometers.info/world-population/world-population-by-year/"
+ },
+ {
+  "id": "bank-rc-signups-rise",
+  "topic": "differences",
+  "difficulty": 1,
+  "passage": "",
+  "ask": "In which month did sign-ups rise the most from the month before?",
+  "options": [
+   "February",
+   "April",
+   "May",
+   "June"
+  ],
+  "right": 1,
+  "why": "The rises are February +30, March -10, April +70, May +50 and June +40. April's +70 is the biggest.",
+  "trap": 3,
+  "trapWhy": "June has the tallest bar, but the question asks for the biggest rise, not the highest month.",
+  "chart": {
+   "kind": "bar",
+   "title": "Monthly sign-ups for a new app",
+   "x": "Month",
+   "y": "sign-ups",
+   "points": [
+    {
+     "label": "Jan",
+     "value": 120
+    },
+    {
+     "label": "Feb",
+     "value": 150
+    },
+    {
+     "label": "Mar",
+     "value": 140
+    },
+    {
+     "label": "Apr",
+     "value": 210
+    },
+    {
+     "label": "May",
+     "value": 260
+    },
+    {
+     "label": "Jun",
+     "value": 300
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-cafe-average",
+  "topic": "averages",
+  "difficulty": 2,
+  "passage": "",
+  "ask": "What was the average number of cups sold per day that week?",
+  "options": [
+   "About 110",
+   "About 131",
+   "About 145",
+   "About 915"
+  ],
+  "right": 1,
+  "why": "80 + 95 + 90 + 110 + 150 + 210 + 180 = 915 cups over 7 days. 915 / 7 is about 131.",
+  "trap": 0,
+  "trapWhy": "110 is the middle value when the days are sorted, the median. The average is the total divided by the number of days.",
+  "chart": {
+   "kind": "line",
+   "title": "Cups of coffee sold by a café",
+   "x": "Day",
+   "y": "cups",
+   "points": [
+    {
+     "label": "Mon",
+     "value": 80
+    },
+    {
+     "label": "Tue",
+     "value": 95
+    },
+    {
+     "label": "Wed",
+     "value": 90
+    },
+    {
+     "label": "Thu",
+     "value": 110
+    },
+    {
+     "label": "Fri",
+     "value": 150
+    },
+    {
+     "label": "Sat",
+     "value": 210
+    },
+    {
+     "label": "Sun",
+     "value": 180
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-shop-share",
+  "topic": "percent",
+  "difficulty": 3,
+  "passage": "",
+  "ask": "What share of the shop's revenue came from shirts?",
+  "options": [
+   "About 30%",
+   "About 43%",
+   "About 60%",
+   "About 75%"
+  ],
+  "right": 1,
+  "why": "Total revenue is 1,200 + 3,000 + 800 + 400 + 1,600 = 7,000. Shirts: 3,000 / 7,000 is about 43%.",
+  "trap": 3,
+  "trapWhy": "75% is 3,000 / 4,000: shirts against all the other products together. A share of revenue divides by the total, shirts included.",
+  "chart": {
+   "kind": "bar",
+   "title": "Revenue by product in one month",
+   "x": "Product",
+   "y": "dollars",
+   "points": [
+    {
+     "label": "Mugs",
+     "value": 1200
+    },
+    {
+     "label": "Shirts",
+     "value": 3000
+    },
+    {
+     "label": "Posters",
+     "value": 800
+    },
+    {
+     "label": "Stickers",
+     "value": 400
+    },
+    {
+     "label": "Bags",
+     "value": 1600
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-subscriber-growth",
+  "topic": "growth",
+  "difficulty": 4,
+  "passage": "",
+  "ask": "Which best describes how the subscriber count is growing?",
+  "options": [
+   "By about 250 each quarter",
+   "By about 25% each quarter",
+   "By about 50% each quarter",
+   "It is slowing down"
+  ],
+  "right": 1,
+  "why": "Each quarter is about 1.25 times the one before: 1,250 / 1,000, 1,560 / 1,250, 1,950 / 1,560 and so on. The jumps in people get bigger, but the percent stays the same.",
+  "trap": 0,
+  "trapWhy": "250 is only the first jump. Later jumps are 310, 390, 490 and 610, so the growth is a steady percent, not a steady number.",
+  "chart": {
+   "kind": "line",
+   "title": "Paying subscribers",
+   "x": "Quarter",
+   "y": "subscribers",
+   "points": [
+    {
+     "label": "Q1",
+     "value": 1000
+    },
+    {
+     "label": "Q2",
+     "value": 1250
+    },
+    {
+     "label": "Q3",
+     "value": 1560
+    },
+    {
+     "label": "Q4",
+     "value": 1950
+    },
+    {
+     "label": "Q5",
+     "value": 2440
+    },
+    {
+     "label": "Q6",
+     "value": 3050
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-channel-cost",
+  "topic": "two steps",
+  "difficulty": 5,
+  "passage": "",
+  "ask": "With $3,000 to spend, how many more customers would you get from social than from podcasts?",
+  "options": [
+   "35",
+   "50",
+   "70",
+   "120"
+  ],
+  "right": 2,
+  "why": "Social: 3,000 / 25 = 120 customers. Podcasts: 3,000 / 60 = 50 customers. 120 - 50 = 70.",
+  "trap": 3,
+  "trapWhy": "120 is how many customers social alone would bring. The question asks how many more than podcasts.",
+  "chart": {
+   "kind": "bar",
+   "title": "Cost of one new customer by channel",
+   "x": "Channel",
+   "y": "dollars",
+   "points": [
+    {
+     "label": "Search",
+     "value": 40
+    },
+    {
+     "label": "Social",
+     "value": 25
+    },
+    {
+     "label": "Podcasts",
+     "value": 60
+    },
+    {
+     "label": "Events",
+     "value": 120
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-order-value",
+  "topic": "differences",
+  "difficulty": 3,
+  "passage": "",
+  "ask": "Between which two months did the average order value fall the most?",
+  "options": [
+   "January to February",
+   "February to March",
+   "March to April",
+   "May to June"
+  ],
+  "right": 1,
+  "why": "The changes are +2, -3, +6, +5 and -2. The biggest fall is February to March, from 44 to 41.",
+  "trap": 3,
+  "trapWhy": "May to June is the most recent fall, but only 2 dollars, against 3 from February to March.",
+  "chart": {
+   "kind": "line",
+   "title": "Average order value in an online shop",
+   "x": "Month",
+   "y": "dollars",
+   "points": [
+    {
+     "label": "Jan",
+     "value": 42
+    },
+    {
+     "label": "Feb",
+     "value": 44
+    },
+    {
+     "label": "Mar",
+     "value": 41
+    },
+    {
+     "label": "Apr",
+     "value": 47
+    },
+    {
+     "label": "May",
+     "value": 52
+    },
+    {
+     "label": "Jun",
+     "value": 50
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-tickets-average",
+  "topic": "averages",
+  "difficulty": 4,
+  "passage": "",
+  "ask": "If Dev's number is left out, by how much does the average number of tickets fall?",
+  "options": [
+   "3",
+   "5",
+   "12",
+   "20"
+  ],
+  "right": 1,
+  "why": "All five: 200 / 5 = 40. Without Dev: 140 / 4 = 35. The average falls by 5.",
+  "trap": 3,
+  "trapWhy": "20 is how far Dev's 60 is above the average of 40. Removing him changes the average by much less, because the other four share the difference.",
+  "chart": {
+   "kind": "bar",
+   "title": "Support tickets answered last week",
+   "x": "Person",
+   "y": "tickets",
+   "points": [
+    {
+     "label": "Ana",
+     "value": 40
+    },
+    {
+     "label": "Ben",
+     "value": 25
+    },
+    {
+     "label": "Cleo",
+     "value": 35
+    },
+    {
+     "label": "Dev",
+     "value": 60
+    },
+    {
+     "label": "Eli",
+     "value": 40
+    }
+   ]
+  },
+  "real": false
+ },
+ {
+  "id": "bank-rc-books-total",
+  "topic": "totals",
+  "difficulty": 1,
+  "passage": "",
+  "ask": "How many books did the club member read in the four years together?",
+  "options": [
+   "24",
+   "54",
+   "63",
+   "72"
+  ],
+  "right": 2,
+  "why": "12 + 18 + 9 + 24 = 63.",
+  "trap": 0,
+  "trapWhy": "24 is the best single year. The question asks for all four years added up.",
+  "chart": {
+   "kind": "bar",
+   "title": "Books read by one book club member",
+   "x": "Year",
+   "y": "books",
+   "points": [
+    {
+     "label": "2021",
+     "value": 12
+    },
+    {
+     "label": "2022",
+     "value": 18
+    },
+    {
+     "label": "2023",
+     "value": 9
+    },
+    {
+     "label": "2024",
+     "value": 24
+    }
+   ]
+  },
+  "real": false
+ }
+]

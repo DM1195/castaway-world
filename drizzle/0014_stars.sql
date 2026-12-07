@@ -1,0 +1,1 @@
+ALTER TABLE "owner_settings" ADD COLUMN "stars_from" timestamp with time zone DEFAULT now() NOT NULL;

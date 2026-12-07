@@ -1,0 +1,1 @@
+ALTER TABLE "habits" ADD COLUMN "per_week" integer DEFAULT 3 NOT NULL;

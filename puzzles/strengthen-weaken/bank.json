@@ -1,0 +1,274 @@
+[
+ {
+  "id": "bank-sw-cafe-music",
+  "topic": "other causes",
+  "difficulty": 1,
+  "passage": "A café owner says: since we started playing slower music, customers stay longer. Slow music makes people linger.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Some customers say they prefer fast music.",
+   "The café added sofas and free wifi the same week it changed the music.",
+   "Other cafés in town also play slow music.",
+   "The café's prices did not change."
+  ],
+  "right": 1,
+  "why": "Sofas and wifi arrived at the same time and could explain the longer stays on their own. The music may have done nothing.",
+  "trap": 0,
+  "trapWhy": "Preferences do not tell us whether the music changed how long people stayed. A second cause that same week does."
+ },
+ {
+  "id": "bank-sw-reading-program",
+  "topic": "comparison",
+  "difficulty": 1,
+  "passage": "A school says its new reading program raised test scores, because scores rose 10 points the year it started.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "Teachers liked the new program.",
+   "The program costs less than the old one.",
+   "Scores at nearby schools without the program stayed the same that year.",
+   "A few students did not take part in the program."
+  ],
+  "right": 2,
+  "why": "If nearby schools without the program did not improve, the rise is less likely to come from something that hit every school, such as an easier test.",
+  "trap": 0,
+  "trapWhy": "Teachers' opinions do not show the scores rose because of the program. A comparison group does."
+ },
+ {
+  "id": "bank-sw-notifications",
+  "topic": "self-selection",
+  "difficulty": 2,
+  "passage": "Users who turn on notifications stay with our app twice as long as users who do not. So we should push every user to turn on notifications.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Some users find notifications annoying.",
+   "Notifications cost nothing to send.",
+   "Most users open the app every day.",
+   "The users who already love the app are the ones most likely to turn notifications on."
+  ],
+  "right": 3,
+  "why": "If keen users choose notifications, the notifications may not be what keeps them. Pushing them on everyone would not create keen users.",
+  "trap": 0,
+  "trapWhy": "Annoyance is a cost worth weighing, but the real hole is that keen users pick notifications themselves."
+ },
+ {
+  "id": "bank-sw-remote-output",
+  "topic": "other causes",
+  "difficulty": 2,
+  "passage": "A company says remote work made its team more productive, since output per person rose after it went remote.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "Employees said in a survey that they like remote work.",
+   "The team's size, goals and tools stayed the same before and after the move.",
+   "Rent for the old office was high.",
+   "Other companies went remote at the same time."
+  ],
+  "right": 1,
+  "why": "If nothing else changed, remote work is the most likely reason output rose. Ruling out other changes is what supports the cause.",
+  "trap": 0,
+  "trapWhy": "Liking remote work does not show it raised output."
+ },
+ {
+  "id": "bank-sw-umbrellas",
+  "topic": "other causes",
+  "difficulty": 2,
+  "passage": "Sales of umbrellas in the shop doubled this month after we moved them next to the door. The new spot is better.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Umbrellas cost more than most items in the shop.",
+   "The shop had the same number of visitors both months.",
+   "It rained on 20 days this month and on 4 days last month.",
+   "Customers can see the door from the street."
+  ],
+  "right": 2,
+  "why": "Five times as many rainy days would raise umbrella sales wherever they sat. The weather can explain the doubling without the new spot.",
+  "trap": 0,
+  "trapWhy": "Price does not change from one month to the next here, so it cannot explain the jump. The weather can."
+ },
+ {
+  "id": "bank-sw-breakfast",
+  "topic": "experiments",
+  "difficulty": 3,
+  "passage": "Students who eat breakfast do better on morning tests, a study found. So eating breakfast improves morning test scores.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "Most students in the study said breakfast is their favorite meal.",
+   "Students who eat breakfast also sleep more.",
+   "The tests were held at 9 in the morning.",
+   "In a follow-up, students randomly given breakfast did better than students randomly given none."
+  ],
+  "right": 3,
+  "why": "Random assignment makes the two groups alike in every other way, so the difference in scores points to breakfast itself.",
+  "trap": 0,
+  "trapWhy": "Opinions say nothing about cause. Random assignment rules out other differences between eaters and skippers."
+ },
+ {
+  "id": "bank-sw-competitor-prices",
+  "topic": "other causes",
+  "difficulty": 3,
+  "passage": "Our competitor lowered its prices and lost market share. So lowering our prices would lose us market share too.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "The competitor is a larger company than ours.",
+   "The competitor's product quality fell sharply at the time it lowered prices.",
+   "Both companies sell in the same markets.",
+   "The competitor has since raised its prices again."
+  ],
+  "right": 1,
+  "why": "A sharp drop in quality can explain the lost share by itself, so the lower prices may not have caused it.",
+  "trap": 0,
+  "trapWhy": "Size alone does not explain why lower prices lost share. A quality drop at the same time does."
+ },
+ {
+  "id": "bank-sw-housing-rents",
+  "topic": "comparison",
+  "difficulty": 3,
+  "passage": "Cities that built more housing saw rents grow more slowly. So building more housing slows rent growth.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "Rents are high in most big cities.",
+   "Builders make money from new housing.",
+   "Before they started building more, those cities had rent growth like the other cities.",
+   "Some cities that built little also had slow rent growth."
+  ],
+  "right": 2,
+  "why": "If the cities started out alike and split only after the building began, the building is the likely reason their rents slowed.",
+  "trap": 0,
+  "trapWhy": "That is background, not evidence about cause. Matching starting trends is what points to the building."
+ },
+ {
+  "id": "bank-sw-flashcards",
+  "topic": "other causes",
+  "difficulty": 4,
+  "passage": "Students who use flashcards score higher on vocabulary tests, so the school should require flashcards.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Flashcards cost money to make.",
+   "Vocabulary tests are a large part of the grade.",
+   "Teachers already use flashcards in class.",
+   "Students who use flashcards also spend much more total time studying than students who do not."
+  ],
+  "right": 3,
+  "why": "Extra study time could explain the higher scores. Requiring flashcards would not give other students that extra time.",
+  "trap": 0,
+  "trapWhy": "Cost is a reason to pause, but it says nothing about whether flashcards cause the higher scores."
+ },
+ {
+  "id": "bank-sw-park-lights",
+  "topic": "comparison",
+  "difficulty": 4,
+  "passage": "Since the city put lights on the park path, fewer people have reported being robbed there. The lights cut crime.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "People say they feel safer on lit paths.",
+   "The lights cost less than expected.",
+   "Robbery reports fell across the whole city over the same time.",
+   "Robbery reports on unlit paths elsewhere in the city did not fall over the same time."
+  ],
+  "right": 3,
+  "why": "If unlit paths saw no drop, the fall on the lit path is special to it, which points to the lights.",
+  "trap": 0,
+  "trapWhy": "Feeling safer is not the same as fewer robberies. A comparison with unlit paths is what shows the drop is due to the lights."
+ },
+ {
+  "id": "bank-sw-big-tech-hire",
+  "topic": "transfer",
+  "difficulty": 4,
+  "passage": "Our new hire from a big tech company will make our product team faster, because big tech teams ship quickly.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "The new hire is paid more than anyone else on the team.",
+   "The new hire likes our product.",
+   "Our team ships every two weeks.",
+   "The new hire's old team shipped quickly because of tools and staff our small company does not have."
+  ],
+  "right": 3,
+  "why": "If the speed came from the old company's tools and staff, it stays there. The hire alone will not bring it.",
+  "trap": 0,
+  "trapWhy": "Pay says nothing about speed. What made the old team fast may not come with the hire."
+ },
+ {
+  "id": "bank-sw-sleep-logs",
+  "topic": "measurement",
+  "difficulty": 5,
+  "passage": "A meditation app says its users sleep 30 minutes more per night after a month, based on the sleep times users type into the app.",
+  "ask": "Which of these, if true, most strengthens the argument?",
+  "options": [
+   "The app has a high rating in the app store.",
+   "Users who log their sleep are the app's most active users.",
+   "Most users meditate in the evening.",
+   "Sleep trackers worn by a random sample of users showed the same increase as their logs."
+  ],
+  "right": 3,
+  "why": "Typed-in sleep times can be wishful. An independent measure on a random sample confirms the gain is real.",
+  "trap": 0,
+  "trapWhy": "A rating shows people like the app, not that the logged sleep is accurate."
+ },
+ {
+  "id": "bank-sw-hospital-doctors",
+  "topic": "reverse cause",
+  "difficulty": 5,
+  "passage": "Hospitals with more doctors per patient have higher death rates. So adding doctors makes care worse.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Doctors at large hospitals work longer shifts.",
+   "The hospitals with the most doctors per patient are the ones that take the sickest patients.",
+   "Death rates have fallen at every hospital over twenty years.",
+   "Patients prefer hospitals near home."
+  ],
+  "right": 1,
+  "why": "Sicker patients die more often and need more doctors. The doctors follow the illness; they do not cause the deaths.",
+  "trap": 0,
+  "trapWhy": "Long shifts could hurt care, but they do not explain why the hospitals with the most doctors per patient have the most deaths. Sicker patients do."
+ },
+ {
+  "id": "bank-sw-race-shoes",
+  "topic": "self-selection",
+  "difficulty": 1,
+  "passage": "The top ten runners in this year's city race all wore Swiftfoot shoes. So Swiftfoot shoes help you win.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Swiftfoot shoes are the most expensive shoes in the race.",
+   "The race was held on a hot day.",
+   "Swiftfoot gave its shoes for free to the fastest runners before the race.",
+   "Swiftfoot sponsors several races a year."
+  ],
+  "right": 2,
+  "why": "If the fastest runners were handed the shoes, they were fast first. The shoes did not make them fast.",
+  "trap": 0,
+  "trapWhy": "Price does not explain anything here. Who got the shoes does."
+ },
+ {
+  "id": "bank-sw-onboarding-email",
+  "topic": "experiments",
+  "difficulty": 3,
+  "passage": "Our new onboarding email cut the share of users who never come back after day one from 60% to 45%.",
+  "ask": "Which of these, if true, most strengthens the claim that the email caused the drop?",
+  "options": [
+   "Users who opened the new email clicked more links.",
+   "The new email is shorter than the old one.",
+   "We changed the app's home screen the same week.",
+   "Users were randomly sent either the old or the new email over the same weeks, and only the new email's group improved."
+  ],
+  "right": 3,
+  "why": "A random split at the same time leaves the email as the only difference between the groups, so it explains the drop.",
+  "trap": 0,
+  "trapWhy": "Clicks show interest in the email, not that it brought more users back."
+ },
+ {
+  "id": "bank-sw-library-fees",
+  "topic": "other causes",
+  "difficulty": 2,
+  "passage": "Since the library started charging late fees, fewer books come back late. Fees make people return books on time.",
+  "ask": "Which of these, if true, most weakens the argument?",
+  "options": [
+   "Some readers complained about the fees.",
+   "The fees are small.",
+   "Most borrowers are students.",
+   "In the same month, the library doubled its loan period from two weeks to four."
+  ],
+  "right": 3,
+  "why": "With twice as long to read, far fewer books would be late even with no fee. The longer loan alone can explain the drop.",
+  "trap": 0,
+  "trapWhy": "Complaints do not tell us why late returns fell. A longer loan period could explain it on its own."
+ }
+]

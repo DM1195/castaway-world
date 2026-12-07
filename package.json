@@ -1,0 +1,56 @@
+{
+  "name": "castaway-world",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "demo": "node scripts/demo.mts",
+    "build": "next build",
+    "start": "next start -p 3005",
+    "test": "vitest run",
+    "lint": "tsc --noEmit && eslint .",
+    "db:generate": "drizzle-kit generate",
+    "story:build": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/story-build.mts",
+    "sync:install": "node scripts/sync.mts install",
+    "sync:uninstall": "node scripts/sync.mts uninstall",
+    "licenses": "node scripts/licenses.mts",
+    "e2e": "playwright test --project=phone --project=desktop",
+    "screenshots": "playwright test --project=screenshots"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.9.0",
+    "@electric-sql/pglite": "0.6.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "bvhecctrl": "0.0.18",
+    "chess.js": "1.4.0",
+    "drizzle-orm": "0.45.4",
+    "next": "15.5.29",
+    "postgres": "4.1.1",
+    "postprocessing": "6.39.6",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "three": "0.187.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.16",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.187.0",
+    "drizzle-kit": "0.31.11",
+    "eslint": "10.15.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "fast-check": "4.11.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.73.0",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,220 @@
+[
+ {
+  "id": "bank-mont-blanc",
+  "kind": "range",
+  "question": "How tall is Mont Blanc, in meters?",
+  "answer": 4806,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mont_Blanc"
+ },
+ {
+  "id": "bank-berlin-wall",
+  "kind": "range",
+  "question": "In what year did the Berlin Wall fall?",
+  "answer": 1989,
+  "unit": "year",
+  "topic": "history",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Berlin_Wall"
+ },
+ {
+  "id": "bank-moon-landing",
+  "kind": "range",
+  "question": "In what year did people first land on the Moon?",
+  "answer": 1969,
+  "unit": "year",
+  "topic": "history",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Apollo_11"
+ },
+ {
+  "id": "bank-wikipedia",
+  "kind": "range",
+  "question": "In what year was Wikipedia launched?",
+  "answer": 2001,
+  "unit": "year",
+  "topic": "history",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Wikipedia"
+ },
+ {
+  "id": "bank-big-ben",
+  "kind": "range",
+  "question": "How tall is the Elizabeth Tower (Big Ben), in meters?",
+  "answer": 96,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Big_Ben"
+ },
+ {
+  "id": "bank-magna-carta",
+  "kind": "range",
+  "question": "In what year was the Magna Carta first sealed?",
+  "answer": 1215,
+  "unit": "year",
+  "topic": "history",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Magna_Carta"
+ },
+ {
+  "id": "bank-victoria",
+  "kind": "range",
+  "question": "What is the surface area of Lake Victoria, in square kilometers?",
+  "answer": 59947,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Victoria"
+ },
+ {
+  "id": "bank-titanic-sank",
+  "kind": "range",
+  "question": "In what year did the Titanic sink?",
+  "answer": 1912,
+  "unit": "year",
+  "topic": "history",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+ },
+ {
+  "id": "bank-tahoe",
+  "kind": "range",
+  "question": "What is the maximum depth of Lake Tahoe, in meters?",
+  "answer": 501,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+ },
+ {
+  "id": "bank-google",
+  "kind": "range",
+  "question": "In what year was Google founded?",
+  "answer": 1998,
+  "unit": "year",
+  "topic": "business",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Google"
+ },
+ {
+  "id": "bank-brooklyn",
+  "kind": "range",
+  "question": "How long is the main span of the Brooklyn Bridge, in meters?",
+  "answer": 486.3,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+ },
+ {
+  "id": "bank-great-wall-moon",
+  "kind": "statement",
+  "question": "The Great Wall of China can be seen with the naked eye from the Moon.",
+  "answer": false,
+  "topic": "places",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+ },
+ {
+  "id": "bank-kilimanjaro-tz",
+  "kind": "statement",
+  "question": "Mount Kilimanjaro is in Tanzania.",
+  "answer": true,
+  "topic": "geography",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+ },
+ {
+  "id": "bank-canberra",
+  "kind": "statement",
+  "question": "Canberra is the capital of Australia.",
+  "answer": true,
+  "topic": "geography",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Canberra"
+ },
+ {
+  "id": "bank-amazon-atlantic",
+  "kind": "statement",
+  "question": "The Amazon river flows into the Atlantic Ocean.",
+  "answer": true,
+  "topic": "geography",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Amazon_River"
+ },
+ {
+  "id": "bank-venus-spin",
+  "kind": "statement",
+  "question": "Venus spins in the opposite direction to most planets in the Solar System.",
+  "answer": true,
+  "topic": "space",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venus"
+ },
+ {
+  "id": "bank-mercury-hottest",
+  "kind": "statement",
+  "question": "Mercury is the hottest planet in the Solar System.",
+  "answer": false,
+  "topic": "space",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Venus"
+ },
+ {
+  "id": "bank-banana-berry",
+  "kind": "statement",
+  "question": "A banana is a berry in the botanical sense.",
+  "answer": true,
+  "topic": "science",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Banana"
+ },
+ {
+  "id": "bank-strawberry-berry",
+  "kind": "statement",
+  "question": "A strawberry is a berry in the botanical sense.",
+  "answer": false,
+  "topic": "science",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Strawberry"
+ },
+ {
+  "id": "bank-sound-water",
+  "kind": "statement",
+  "question": "Sound travels faster in water than in air.",
+  "answer": true,
+  "topic": "science",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Speed_of_sound"
+ },
+ {
+  "id": "bank-istanbul",
+  "kind": "statement",
+  "question": "Istanbul is the capital of Turkey.",
+  "answer": false,
+  "topic": "geography",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ankara"
+ },
+ {
+  "id": "bank-mauna-kea",
+  "kind": "statement",
+  "question": "Measured from base to peak, Mount Everest is the tallest mountain on Earth.",
+  "answer": false,
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mauna_Kea"
+ },
+ {
+  "id": "bank-pacific-largest",
+  "kind": "statement",
+  "question": "The Pacific is the largest ocean on Earth.",
+  "answer": true,
+  "topic": "geography",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+ }
+]

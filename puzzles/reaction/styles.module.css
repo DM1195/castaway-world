@@ -1,0 +1,4 @@
+.react-row { display: flex; gap: var(--space-sm); }
+.react-box { flex: 1; min-height: 120px; border: var(--border-thick) solid var(--color-navy); background: var(--color-cream-dark); color: var(--color-navy); font: inherit; font-size: 20px; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.react-box:global(.go) { background: var(--color-green); color: var(--color-paper); }
+.react-box:global(.stop) { background: var(--color-red); color: var(--color-paper); }

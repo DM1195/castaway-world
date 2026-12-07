@@ -1,0 +1,9 @@
+# gitleaks (run by .github/workflows/check.yml): the default rules, plus one allowance. The compiled story names its
+# chapters with keys like "chapter-elias-2", which the generic-api-key rule reads as a key.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Story chapter keys in engine/story/script.json"
+regexTarget = "line"
+regexes = ['''^\s*"key": "chapter-[a-z-]+-\d+",?$''']

@@ -1,0 +1,292 @@
+[
+ {
+  "id": "bank-fa-coffee-startups",
+  "topic": "causation",
+  "difficulty": 1,
+  "passage": "Cities with more coffee shops have more startups per person. So a city that wants more startups should open more coffee shops.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It treats two things that rise together as if one causes the other, when a third factor could drive both.",
+   "It assumes every startup founder drinks coffee.",
+   "It uses the word startup in two different senses.",
+   "It relies on evidence from only one city.",
+   "It attacks the people who disagree instead of their reasons."
+  ],
+  "right": 0,
+  "why": "Rising together is not proof of cause. A young, well-paid workforce attracts both coffee shops and startups, so more coffee shops alone would not add startups.",
+  "trap": 1,
+  "trapWhy": "The argument does not need every founder to drink coffee. Its problem is the leap from a link to a cause."
+ },
+ {
+  "id": "bank-fa-newsletter-survey",
+  "topic": "sampling",
+  "difficulty": 1,
+  "passage": "We asked the people who follow our newsletter whether they like it, and 92% said yes. So most people in our industry like our newsletter.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "92% is not high enough to say most.",
+   "It confuses liking the newsletter with reading it.",
+   "The people asked chose to follow the newsletter, so they are far more likely to like it than the industry as a whole.",
+   "It assumes the newsletter will stay the same in future."
+  ],
+  "right": 2,
+  "why": "Followers picked the newsletter themselves, so they are not a fair sample of the industry. The survey can only speak for followers.",
+  "trap": 0,
+  "trapWhy": "92% would easily be most. The number is fine; the problem is who was asked."
+ },
+ {
+  "id": "bank-fa-dropouts",
+  "topic": "survivorship",
+  "difficulty": 2,
+  "passage": "Every founder I have read about who dropped out of college went on to build a huge company. So dropping out improves your chances of building a huge company.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes college teaches nothing useful.",
+   "It generalizes from founders to all workers.",
+   "It never defines what a huge company is.",
+   "It looks only at dropouts who succeeded and became famous, and ignores the many who dropped out and failed."
+  ],
+  "right": 3,
+  "why": "People write about winners, so the dropouts you read about are the rare successes. The many dropouts who failed never appear, which makes dropping out look far better than it is.",
+  "trap": 0,
+  "trapWhy": "The argument does not rely on that. Even if college taught a lot, the evidence would still be skewed toward the winners."
+ },
+ {
+  "id": "bank-fa-trusted",
+  "topic": "circular reasoning",
+  "difficulty": 2,
+  "passage": "Our product is the most trusted in its category, because customers trust it more than any other product like it.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It does not say how many customers were asked.",
+   "The reason given just restates the claim in other words, so it gives no support.",
+   "It assumes trust leads to sales.",
+   "It attacks competitors instead of praising the product."
+  ],
+  "right": 1,
+  "why": "Most trusted and trusted more than any other are the same statement. A claim cannot be its own evidence.",
+  "trap": 0,
+  "trapWhy": "Adding a number of customers would not fix it, because the reason and the claim would still be the same statement."
+ },
+ {
+  "id": "bank-fa-raise-prices",
+  "topic": "false choice",
+  "difficulty": 2,
+  "passage": "Either we raise prices this month or the company runs out of money by summer. Nobody wants to run out of money, so we must raise prices.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes customers will accept higher prices.",
+   "It relies on a feeling instead of numbers.",
+   "It changes the meaning of money halfway through.",
+   "It offers only two options when others exist, such as cutting costs, raising money or selling more."
+  ],
+  "right": 3,
+  "why": "The argument pretends there are only two paths. Cutting costs, raising money or selling more could also keep the company alive.",
+  "trap": 0,
+  "trapWhy": "That is a real risk, but the deeper flaw is pretending that raising prices is the only way to avoid running out of money."
+ },
+ {
+  "id": "bank-fa-new-hire-feedback",
+  "topic": "attacking the person",
+  "difficulty": 2,
+  "passage": "Priya says our onboarding is confusing, but she has only worked here three weeks, so we can ignore her.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It dismisses the point because of who made it instead of checking whether the onboarding really is confusing.",
+   "It assumes three weeks is too short to learn the product.",
+   "It assumes Priya will leave the company soon.",
+   "It generalizes from one employee to every new hire."
+  ],
+  "right": 0,
+  "why": "Whether the onboarding is confusing has nothing to do with how long Priya has been there. The argument skips the claim and goes after the person.",
+  "trap": 1,
+  "trapWhy": "Short tenure may even make her the best judge of onboarding. Either way, her tenure says nothing about whether her claim is true."
+ },
+ {
+  "id": "bank-fa-two-apps",
+  "topic": "hasty generalization",
+  "difficulty": 1,
+  "passage": "I tried two meal-planning apps and both were buggy. Meal-planning apps are just badly built.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes the bugs were the apps' fault, not the phone's.",
+   "It draws a conclusion about a whole category from only two examples.",
+   "It confuses buggy with useless.",
+   "It relies on what most users think."
+  ],
+  "right": 1,
+  "why": "Two apps are far too few to judge every app of that kind. There could be dozens that work well.",
+  "trap": 0,
+  "trapWhy": "Possible, but even if the bugs were the apps' fault, two apps cannot speak for all of them."
+ },
+ {
+  "id": "bank-fa-popular-diet",
+  "topic": "popularity",
+  "difficulty": 1,
+  "passage": "This diet must work. Millions of people have tried it.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "Millions is probably an exaggeration.",
+   "It assumes the diet is safe.",
+   "It ignores how much the diet costs.",
+   "How many people tried something says nothing about whether it worked for them."
+  ],
+  "right": 3,
+  "why": "Popularity measures how many people tried the diet, not what happened to them. Millions could have tried it and failed.",
+  "trap": 0,
+  "trapWhy": "Even if exactly that many tried it, popularity is not evidence of results."
+ },
+ {
+  "id": "bank-fa-green-button",
+  "topic": "causation",
+  "difficulty": 3,
+  "passage": "We changed the checkout button to green on Monday, and sales were up 15% that week. The green button raised sales.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "A 15% rise is too small to matter.",
+   "It assumes green is most people's favorite color.",
+   "It assumes that because sales rose after the change, the change caused the rise, without ruling out other causes that week.",
+   "It uses the word sales to mean two different things."
+  ],
+  "right": 2,
+  "why": "Something else that week, such as a holiday, a discount or a newsletter, could explain the rise. Without a comparison, the timing proves nothing.",
+  "trap": 0,
+  "trapWhy": "15% is a large change. The problem is the missing comparison, not the size."
+ },
+ {
+  "id": "bank-fa-star-team",
+  "topic": "parts and whole",
+  "difficulty": 3,
+  "passage": "Each player on this team is among the best in the league, so the team will be the best in the league.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It does not say which league it means.",
+   "It assumes the players will stay healthy all season.",
+   "It assumes that what is true of each part is true of the whole, but great players may not play well together.",
+   "It relies on the opinion of the team's fans."
+  ],
+  "right": 2,
+  "why": "A team's results depend on how the players work together, not only on each player's skill. Strong parts do not guarantee a strong whole.",
+  "trap": 1,
+  "trapWhy": "Injuries could hurt any team, but the argument would still be flawed with every player healthy."
+ },
+ {
+  "id": "bank-fa-rare-test",
+  "topic": "base rates",
+  "difficulty": 4,
+  "passage": "A test for a rare disease is 99% accurate. Sam tested positive, so Sam almost certainly has the disease.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes Sam took the test correctly.",
+   "It ignores how rare the disease is: when very few people have it, most positive results can be false alarms even from an accurate test.",
+   "It assumes 99% is the same as 100%.",
+   "It relies on one test result instead of a doctor's opinion."
+  ],
+  "right": 1,
+  "why": "If 1 in 10,000 people has the disease and the test wrongly flags 1% of healthy people, about 100 healthy people test positive for every 1 sick person. A positive result then means Sam most likely does not have it.",
+  "trap": 0,
+  "trapWhy": "Even a perfectly taken test gives many false positives when the disease is rare. The missing piece is how rare it is."
+ },
+ {
+  "id": "bank-fa-referral",
+  "topic": "needed versus enough",
+  "difficulty": 3,
+  "passage": "To get into the program you need a referral. Lena has a referral, so she will get in.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes the referral is from someone the program trusts.",
+   "It assumes Lena wants to join the program.",
+   "It treats something needed to get in as if it were enough to get in.",
+   "It does not say how many people apply."
+  ],
+  "right": 2,
+  "why": "A referral is a requirement, not a guarantee. Lena could have one and still be turned down for other reasons.",
+  "trap": 0,
+  "trapWhy": "Who wrote the referral does not matter here. Even a great referral only meets one requirement."
+ },
+ {
+  "id": "bank-fa-fail-fast",
+  "topic": "shifting meaning",
+  "difficulty": 4,
+  "passage": "Experts say a startup should fail fast. Our startup has failed to reach its goals for three years, so we are doing exactly what the experts recommend.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It uses fail in two senses: fail fast means testing ideas quickly and dropping bad ones, not missing goals slowly for years.",
+   "It assumes the experts are right.",
+   "It does not say what the startup's goals were.",
+   "It relies on the opinion of experts outside the company."
+  ],
+  "right": 0,
+  "why": "The advice is about learning quickly from small failures. Three years of missed goals is the opposite of fast, so the word fail is doing two different jobs.",
+  "trap": 1,
+  "trapWhy": "Even if the advice is good, the argument misreads it by switching the meaning of fail."
+ },
+ {
+  "id": "bank-fa-due-launch",
+  "topic": "chance",
+  "difficulty": 5,
+  "passage": "Our last five product launches flopped. Each launch succeeds or fails independently of the others, so the next one is due to succeed.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes the launches really were independent.",
+   "It does not say what counts as a flop.",
+   "Five launches are too few to learn anything from.",
+   "If each launch is independent, past flops do not make the next one more likely to succeed: nothing is due."
+  ],
+  "right": 3,
+  "why": "Independent means the past has no effect on the next result. The argument states that and then reasons as if five flops had raised the odds.",
+  "trap": 0,
+  "trapWhy": "The argument itself says the launches are independent. Its error is reasoning against its own premise, not choosing that premise."
+ },
+ {
+  "id": "bank-fa-sunk-feature",
+  "topic": "sunk cost",
+  "difficulty": 5,
+  "passage": "We have already spent $200,000 building this feature, so we have to finish it, even though users have told us they do not want it.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "$200,000 is not much for a feature.",
+   "It assumes users know what they want.",
+   "It lets money already spent, which cannot be recovered either way, decide what to do next.",
+   "It does not say who built the feature."
+  ],
+  "right": 2,
+  "why": "The $200,000 is gone whether the feature ships or not. The decision should rest on what finishing will cost and earn from now on.",
+  "trap": 0,
+  "trapWhy": "The amount is beside the point. Any sum already spent is gone either way."
+ },
+ {
+  "id": "bank-fa-pricing-test",
+  "topic": "straw man",
+  "difficulty": 4,
+  "passage": "Maya wants us to test the new pricing on 10% of customers before rolling it out. But we cannot just stop changing prices forever, so her plan makes no sense.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes 10% of customers is too small a test.",
+   "It argues against a position Maya never took: she asked for a small test first, not for never changing prices.",
+   "It assumes the new pricing is better than the old one.",
+   "It ignores what competitors charge."
+  ],
+  "right": 1,
+  "why": "Maya proposed a test before a rollout. The argument swaps her plan for an extreme one and knocks that down instead.",
+  "trap": 0,
+  "trapWhy": "The argument never discusses the size of the test. It attacks a plan Maya did not make."
+ },
+ {
+  "id": "bank-fa-chef-app",
+  "topic": "authority",
+  "difficulty": 3,
+  "passage": "A famous chef says this new budgeting app is the best way to manage a startup's money, so it must be.",
+  "ask": "What is the main flaw in this argument?",
+  "options": [
+   "It assumes all budgeting apps are alike.",
+   "It relies on someone famous for cooking as if that made them an expert on budgeting software.",
+   "It does not say how much the app costs.",
+   "It assumes startups need to manage money."
+  ],
+  "right": 1,
+  "why": "Fame in one field gives no special knowledge in another. The argument offers no evidence about the app itself.",
+  "trap": 0,
+  "trapWhy": "The argument does not assume that. It picks one app as best, on the word of someone whose expertise is elsewhere."
+ }
+]

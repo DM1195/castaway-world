@@ -1,0 +1,1 @@
+{"label": "GitHub Issues", "description": "Each repository's issues become tasks: opened, closed and reopened.", "run": "Add a webhook in the repository's settings: payload URL https://<your-world>/api/github, content type application/json, the secret from GITHUB_WEBHOOK_SECRET, and the Issues event only."}

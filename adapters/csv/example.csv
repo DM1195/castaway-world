@@ -1,0 +1,4 @@
+id,type,project,occurredAt,source,value,meta.name,meta.value,meta.unit
+csv-sale-1,sale_or_client,Harbor Bakery,2026-11-02T15:00:00Z,sheet,,,,
+csv-ship-1,shipped,Night Radio,2026-11-03T17:10:00Z,sheet,,,,
+,metric,Harbor Bakery,2026-11-04T09:00:00Z,sheet,,margin,24,%

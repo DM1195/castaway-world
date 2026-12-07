@@ -1,0 +1,24 @@
+.grid-table { display: grid; gap: var(--space-sm); }
+.grid-row { display: grid; grid-template-columns: 80px repeat(auto-fit, minmax(110px, 1fr)); gap: var(--space-sm); align-items: end; }
+.grid-name { font-weight: 700; padding-bottom: 12px; }
+.grid-wrong { color: var(--color-red); }
+.lg-wrap { max-width: 100%; overflow-x: auto; }
+.lg-table { border-collapse: collapse; font-size: 14px; }
+.lg-table th, .lg-table td { border: 1px solid var(--color-navy); padding: 4px 6px; text-align: center; min-width: 36px; }
+.lg-table thead th { font-weight: 600; }
+.lg-table th[scope="row"] { text-align: left; }
+.lg-table .lg-group { text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; }
+.lg-table .lg-first { border-left-width: 3px; }
+.lg-table td { color: var(--color-navy-70); }
+.lg-table td.lg-yes { background: var(--color-mustard); color: var(--color-navy); font-weight: 700; }
+.lg-play { width: 100%; table-layout: fixed; }
+.lg-play th, .lg-play td { padding: 0; }
+.lg-play thead th { font-size: 13px; padding: 4px 2px; overflow-wrap: anywhere; }
+.lg-play th[scope="row"] { width: 64px; padding-left: 4px; font-size: 15px; }
+.lg-box { width: 100%; min-height: 44px; border: 0; background: var(--color-paper); color: var(--color-navy-70); font: inherit; font-size: 15px; cursor: pointer; }
+.lg-box[data-mark="2"] { background: var(--color-mustard); color: var(--color-navy); font-weight: 700; }
+.clue-fold summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.clue-strike { all: unset; cursor: pointer; display: block; min-height: 32px; }
+.clue-strike[aria-pressed="true"] { text-decoration: line-through; color: var(--color-muted); }
+.lg-table td:global(.lit) { box-shadow: inset 0 0 0 3px var(--color-red); }
+.lg-table td:global(.ask) { background: var(--color-mustard-light); }

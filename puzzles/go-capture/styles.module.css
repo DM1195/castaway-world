@@ -1,0 +1,13 @@
+.go-board { width: min(100%, 400px); height: auto; background: var(--color-mustard-light); border: var(--border-thick) solid var(--color-navy); }
+.go-line { stroke: var(--color-navy); stroke-width: 1; }
+.go-label { font-size: 12px; fill: var(--color-navy-70); text-anchor: middle; dominant-baseline: central; }
+.go-black { fill: var(--color-navy); }
+.go-white { fill: var(--color-paper); stroke: var(--color-navy); stroke-width: 1.5; }
+.go-mark { fill: var(--color-red); }
+.go-spot { fill: transparent; cursor: pointer; }
+.go-spot:hover { fill: var(--color-navy-20); }
+.go-picked { fill: none; stroke: var(--color-red); stroke-width: 3; }
+.go-num { font-size: 14px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.go-num:global(.on-black) { fill: var(--color-paper); }
+.go-num:global(.on-white) { fill: var(--color-navy); }
+.go-dot { fill: none; stroke: var(--color-red); stroke-width: 2.5; stroke-dasharray: 4 3; }

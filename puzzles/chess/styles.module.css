@@ -1,0 +1,7 @@
+.chess-board { width: min(100%, 440px); border: var(--border-thick) solid var(--color-navy); display: grid; }
+.chess-row { display: grid; grid-template-columns: repeat(8, 1fr); }
+.chess-sq { aspect-ratio: 1; border: 0; padding: 0; background: var(--color-paper); display: grid; place-items: center; cursor: pointer; }
+.chess-piece { width: 88%; height: 88%; pointer-events: none; user-select: none; }
+.chess-sq:global(.dark) { background: var(--color-cream-dark); }
+.chess-sq:global(.picked) { background: var(--color-mustard-light); }
+.chess-played { outline: 2px dashed var(--color-navy); outline-offset: -2px; }

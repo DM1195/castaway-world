@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bank-update",
+  "topic": "business writing",
+  "difficulty": 1,
+  "text": "I just wanted to take a moment to reach out and give you a quick update on where things currently stand with the project, because I know it has been a little while since we last talked about it in any real detail. Basically, at this point in time, we are pretty much on track to finish the first version by the end of the month, assuming that nothing unexpected comes up between now and then that would slow us down."
+ },
+ {
+  "id": "bank-meeting",
+  "topic": "business writing",
+  "difficulty": 2,
+  "text": "It would be really great if we could find some time at some point next week to sit down together and have a conversation about the plan for the launch, since there are a number of different things that we still need to figure out and make decisions about before we can actually move forward with it in any meaningful way."
+ },
+ {
+  "id": "bank-pricing",
+  "topic": "business writing",
+  "difficulty": 3,
+  "text": "When it comes to the question of how we should go about pricing the new plan, I think that it is probably fair to say that we should most likely start out with a price that is somewhat lower than what we eventually want to charge, so that we can get a sense of whether or not people are actually willing to pay for it at all."
+ },
+ {
+  "id": "bank-hiring",
+  "topic": "business writing",
+  "difficulty": 4,
+  "text": "The reason why I think we should hold off on hiring another person right now is because of the fact that we do not yet have a really clear picture of what exactly that person would be doing on a day to day basis, and I would rather wait until we have a much better understanding of that before we commit to bringing someone on."
+ },
+ {
+  "id": "bank-feedback",
+  "topic": "business writing",
+  "difficulty": 5,
+  "text": "Thank you so much for taking the time out of your busy schedule to share your thoughts and feedback on the draft that I sent over to you. I really do appreciate it a lot, and I have gone through all of your comments very carefully and made changes to the draft in order to address each and every one of the points that you raised."
+ },
+ {
+  "id": "bank-launch",
+  "topic": "business writing",
+  "difficulty": 1,
+  "text": "In terms of the launch itself, what we are going to do is send out an email to everyone on the list first thing in the morning, and then after that we will also be posting about it on social media later on in the day, so that we can reach as many different people as we possibly can over the course of the day."
+ },
+ {
+  "id": "bank-delay",
+  "topic": "business writing",
+  "difficulty": 2,
+  "text": "Unfortunately, due to a number of different factors that were mostly outside of our control, we have unfortunately not been able to finish the work by the date that we had originally planned to have it done by, and so as a result of this we are now going to need to push the deadline back by roughly about two weeks or so."
+ },
+ {
+  "id": "bank-customers",
+  "topic": "business writing",
+  "difficulty": 3,
+  "text": "One of the things that we have been noticing more and more over the course of the last few weeks is that a lot of the customers who sign up for the free trial end up not really using the product very much at all during the first few days, which probably means that we need to do a better job of helping them get started."
+ },
+ {
+  "id": "bank-priority",
+  "topic": "business writing",
+  "difficulty": 4,
+  "text": "At the end of the day, I think the most important thing for us to focus on right now is really just making sure that the people who are already using the product are happy with it, rather than spending a lot of our time and energy trying to go out and find a whole bunch of new people to sign up."
+ },
+ {
+  "id": "bank-email",
+  "topic": "business writing",
+  "difficulty": 5,
+  "text": "I am writing to you today in order to follow up on the email that I sent to you a couple of weeks ago regarding the possibility of working together on something, since I have not yet heard back from you and I wanted to make sure that my message did not somehow get lost or buried in your inbox."
+ },
+ {
+  "id": "bank-process",
+  "topic": "business writing",
+  "difficulty": 1,
+  "text": "The way that the process currently works is that every single time a new order comes in, someone on the team has to manually go in and copy all of the details over from one system into another system by hand, which takes up a lot of time and also tends to lead to a fair number of mistakes being made along the way."
+ },
+ {
+  "id": "bank-decision",
+  "topic": "business writing",
+  "difficulty": 2,
+  "text": "After thinking about it for quite a long time and going back and forth on it a number of times, I have finally come to the decision that it would probably be best for us to go ahead and move forward with the second option rather than the first one, mainly because it seems like it would be a lot easier to change later on if we need to."
+ },
+ {
+  "id": "bank-research",
+  "topic": "business writing",
+  "difficulty": 3,
+  "text": "Over the course of the past month, we went ahead and spoke with a total of around twenty or so different people who fit the description of the kind of customer we are trying to reach, and the thing that came up again and again in almost every single one of those conversations was that they find the setup process far too confusing."
+ },
+ {
+  "id": "bank-budget",
+  "topic": "business writing",
+  "difficulty": 4,
+  "text": "With regard to the budget for the next quarter, it is my opinion that we should try to be quite careful about how much money we are spending on things that are not directly connected to bringing in revenue, at least until such time as we are in a somewhat more stable position financially than we are at the moment."
+ },
+ {
+  "id": "bank-intro",
+  "topic": "business writing",
+  "difficulty": 5,
+  "text": "Hi there, my name is Sam and I am the person who is in charge of looking after partnerships here at the company, and I am reaching out to you today because I came across your work recently and I thought that there might be some kind of opportunity for the two of us to potentially collaborate on something together in the future."
+ },
+ {
+  "id": "bank-weekly",
+  "topic": "business writing",
+  "difficulty": 1,
+  "text": "This past week was honestly a pretty busy one for the whole team, and we managed to get quite a lot of different things done, including finishing up the new version of the sign-up page, fixing a number of small bugs that people had reported to us, and also starting to make some early plans for what we want to work on next month."
+ },
+ {
+  "id": "bank-apology",
+  "topic": "business writing",
+  "difficulty": 2,
+  "text": "I wanted to say that I am really very sorry about the mix-up with your order last week, and I completely understand how frustrating it must have been for you to receive the wrong item after waiting for so long, and I want you to know that we are doing everything that we possibly can in order to make sure that it does not happen again."
+ },
+ {
+  "id": "bank-goal",
+  "topic": "business writing",
+  "difficulty": 3,
+  "text": "The main goal that we have set for ourselves for the rest of this year is basically to try and grow the number of people who pay for the product each month to a point where the business is able to cover all of its own costs without us needing to rely on any kind of outside money in order to keep going."
+ },
+ {
+  "id": "bank-tool",
+  "topic": "business writing",
+  "difficulty": 4,
+  "text": "The new tool that we started using a little while ago has actually turned out to be really quite helpful for the team so far, in the sense that it has made it a lot easier for everyone to keep track of what everybody else is working on at any given moment, without anyone needing to constantly ask each other for updates."
+ },
+ {
+  "id": "bank-lesson",
+  "topic": "business writing",
+  "difficulty": 5,
+  "text": "If there is one single lesson that I have taken away from the whole experience of building this thing over the past year, it would have to be that it is almost always a much better idea to put something simple out into the world early on and learn from it, than to spend months and months trying to make it perfect first."
+ }
+]

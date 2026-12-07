@@ -1,0 +1,110 @@
+[
+ {
+  "id": "bank-au-brick",
+  "topic": "everyday objects",
+  "difficulty": 1,
+  "object": "a brick"
+ },
+ {
+  "id": "bank-au-paperclip",
+  "topic": "everyday objects",
+  "difficulty": 1,
+  "object": "a paperclip"
+ },
+ {
+  "id": "bank-au-empty-cardboard-box",
+  "topic": "everyday objects",
+  "difficulty": 1,
+  "object": "an empty cardboard box"
+ },
+ {
+  "id": "bank-au-bedsheet",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "a bedsheet"
+ },
+ {
+  "id": "bank-au-tin-can",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "a tin can"
+ },
+ {
+  "id": "bank-au-shoelace",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "a shoelace"
+ },
+ {
+  "id": "bank-au-wooden-spoon",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "a wooden spoon"
+ },
+ {
+  "id": "bank-au-old-newspaper",
+  "topic": "everyday objects",
+  "difficulty": 1,
+  "object": "an old newspaper"
+ },
+ {
+  "id": "bank-au-old-car-tire",
+  "topic": "everyday objects",
+  "difficulty": 3,
+  "object": "an old car tire"
+ },
+ {
+  "id": "bank-au-empty-plastic-bottle",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "an empty plastic bottle"
+ },
+ {
+  "id": "bank-au-single-sock",
+  "topic": "everyday objects",
+  "difficulty": 3,
+  "object": "a single sock"
+ },
+ {
+  "id": "bank-au-ladder",
+  "topic": "everyday objects",
+  "difficulty": 3,
+  "object": "a ladder"
+ },
+ {
+  "id": "bank-au-bucket",
+  "topic": "everyday objects",
+  "difficulty": 2,
+  "object": "a bucket"
+ },
+ {
+  "id": "bank-au-rubber-band",
+  "topic": "everyday objects",
+  "difficulty": 3,
+  "object": "a rubber band"
+ },
+ {
+  "id": "bank-au-umbrella",
+  "topic": "everyday objects",
+  "difficulty": 4,
+  "object": "an umbrella"
+ },
+ {
+  "id": "bank-au-wire-coat-hanger",
+  "topic": "everyday objects",
+  "difficulty": 4,
+  "object": "a wire coat hanger"
+ },
+ {
+  "id": "bank-au-single-playing-card",
+  "topic": "everyday objects",
+  "difficulty": 5,
+  "object": "a single playing card"
+ },
+ {
+  "id": "bank-au-coffee-mug",
+  "topic": "everyday objects",
+  "difficulty": 4,
+  "object": "a coffee mug"
+ }
+]

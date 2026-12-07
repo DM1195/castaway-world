@@ -1,0 +1,274 @@
+[
+ {
+  "id": "bank-af-gym-classes",
+  "topic": "demand",
+  "difficulty": 1,
+  "passage": "Our gym's evening classes are always full, so adding more evening classes will bring in more members.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Morning classes are less popular than evening classes.",
+   "Some people who would join are kept away because the evening classes are full.",
+   "Evening classes are the gym's most profitable classes.",
+   "Members prefer group classes to training alone."
+  ],
+  "right": 1,
+  "why": "If full classes kept no one away, more classes would only spread the same members out. The argument needs demand that is not being met.",
+  "trap": 0,
+  "trapWhy": "The argument works whether or not morning classes are popular. It is about unmet demand in the evening."
+ },
+ {
+  "id": "bank-af-sunday-bakery",
+  "topic": "demand",
+  "difficulty": 1,
+  "passage": "Ravi's bakery should open on Sundays, because the farmers' market next door is busiest on Sundays.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "The bakery sells the same things as the farmers' market.",
+   "Ravi lives near the bakery.",
+   "Some of the farmers' market crowd would buy from the bakery.",
+   "Sunday is the busiest day for every shop in town."
+  ],
+  "right": 2,
+  "why": "A busy market next door only helps if some of those shoppers walk into the bakery. Without that, the crowd is irrelevant.",
+  "trap": 0,
+  "trapWhy": "Selling the same things would make the bakery compete with the market. The argument needs the crowd to buy, not the goods to match."
+ },
+ {
+  "id": "bank-af-support-hire",
+  "topic": "cause",
+  "difficulty": 2,
+  "passage": "Our support emails take two days to answer. If we hire a second support person, customers will be happier.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "The second person will work as fast as the first.",
+   "Most customers email support every week.",
+   "Slow replies are part of what makes customers less happy than they could be.",
+   "Email is the company's only support channel."
+  ],
+  "right": 2,
+  "why": "Faster replies only make customers happier if the wait bothers them now. If it does not, a second hire changes nothing they care about.",
+  "trap": 0,
+  "trapWhy": "Even a slower second person would cut the wait. The argument does not need equal speed; it needs the wait to matter."
+ },
+ {
+  "id": "bank-af-course-price",
+  "topic": "pricing",
+  "difficulty": 2,
+  "passage": "Ana's online course sold 300 copies at $50. If she cuts the price to $25, she will make more money.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Some buyers thought $50 was too high.",
+   "At $25 she will sell more than 600 copies.",
+   "Her course is better than other courses that cost $25.",
+   "She will not raise the price again later."
+  ],
+  "right": 1,
+  "why": "300 copies at $50 is $15,000. At $25 she needs more than 600 sales to beat that, so the argument depends on sales more than doubling.",
+  "trap": 0,
+  "trapWhy": "A few price-sensitive buyers is not enough. She needs more than twice as many sales, or she earns less."
+ },
+ {
+  "id": "bank-af-four-day-week",
+  "topic": "measurement",
+  "difficulty": 2,
+  "passage": "Since we moved the team to a four-day week, we ship as many features as before. So the four-day week has not hurt our work.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "The team prefers the four-day week.",
+   "Other teams should move to a four-day week.",
+   "The number of features shipped is a fair measure of the team's work, so quality and other work did not quietly drop.",
+   "The team hired more people after the move."
+  ],
+  "right": 2,
+  "why": "The only evidence is the feature count. If quality, support or planning slipped, the work could be worse while the count stays the same.",
+  "trap": 0,
+  "trapWhy": "Liking the new schedule says nothing about whether the work held up."
+ },
+ {
+  "id": "bank-af-first-week-churn",
+  "topic": "cause",
+  "difficulty": 3,
+  "passage": "Most of our users who quit left in their first week. So improving the first-week experience will cut the number who quit.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Users who stay past the first week rarely leave.",
+   "The first-week experience is part of why those users left.",
+   "Competitors have a better first-week experience.",
+   "Most users sign up on a phone."
+  ],
+  "right": 1,
+  "why": "Leaving early does not prove the first week drove them away; they might have signed up by mistake. The fix only works if the experience is part of the cause.",
+  "trap": 0,
+  "trapWhy": "The argument is about first-week leavers only. It needs their reason to be the first week, not anything about later users."
+ },
+ {
+  "id": "bank-af-bike-lanes",
+  "topic": "measurement",
+  "difficulty": 3,
+  "passage": "The new city bike lanes are a success: cycling on those streets doubled in the first year.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Cycling is healthier than driving.",
+   "The lanes cost less than expected.",
+   "The extra cyclists on those streets are not mostly riders who moved over from nearby streets.",
+   "Most drivers support the new lanes."
+  ],
+  "right": 2,
+  "why": "If riders just switched streets, the city has the same amount of cycling, moved around. Doubling on those streets counts as success only if some of it is new.",
+  "trap": 0,
+  "trapWhy": "Health may be why bike lanes are good, but the evidence only works if the cycling is new, not moved."
+ },
+ {
+  "id": "bank-af-dark-mode",
+  "topic": "cause",
+  "difficulty": 3,
+  "passage": "Our survey shows customers want a dark mode. So adding dark mode will help us keep customers.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Dark mode is easy to build.",
+   "Customers who want dark mode would be more likely to stay if they got it.",
+   "Every customer answered the survey.",
+   "Competitors already offer dark mode."
+  ],
+  "right": 1,
+  "why": "Wanting a feature is not the same as leaving without it. The argument needs dark mode to change whether customers stay.",
+  "trap": 0,
+  "trapWhy": "How hard it is to build matters for whether to build it, not for whether it keeps customers."
+ },
+ {
+  "id": "bank-af-reading-sleep",
+  "topic": "cause",
+  "difficulty": 4,
+  "passage": "Jo reads every night before bed, and she sleeps better than her roommate, who does not. So reading at night helps people sleep.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Jo reads paper books, not screens.",
+   "Jo's better sleep is not explained by some other difference between her and her roommate.",
+   "Most people do not read before bed.",
+   "Jo's roommate wants to sleep better."
+  ],
+  "right": 1,
+  "why": "Two people differ in many ways: age, stress, caffeine, a quieter side of the room. The argument only works if reading is the difference that matters.",
+  "trap": 0,
+  "trapWhy": "The argument does not depend on what Jo reads. It depends on ruling out other differences between the two people."
+ },
+ {
+  "id": "bank-af-free-plan",
+  "topic": "value",
+  "difficulty": 4,
+  "passage": "We should drop our free plan. Only 2% of free users ever upgrade to a paid plan.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "2% is lower than other companies' upgrade rates.",
+   "Paid users never started on the free plan.",
+   "The free plan brings in less value than it costs, counting upgrades and anything else free users bring, such as referrals.",
+   "Free users complain more than paid users."
+  ],
+  "right": 2,
+  "why": "A 2% upgrade rate can still pay off if free users are cheap to serve or bring in paying users. Dropping the plan makes sense only if it costs more than it returns.",
+  "trap": 0,
+  "trapWhy": "Even a below-average rate could be worth it. The comparison with other companies is not needed."
+ },
+ {
+  "id": "bank-af-school-speed",
+  "topic": "cause",
+  "difficulty": 4,
+  "passage": "Last year the town cut the speed limit near the school, and accidents there fell by half. Other towns should cut their speed limits near schools too.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Other towns have as many accidents near schools.",
+   "Most parents drive their children to school.",
+   "The fall in accidents was at least partly caused by the lower speed limit.",
+   "Drivers in this town ignore speed limits more than drivers elsewhere."
+  ],
+  "right": 2,
+  "why": "If accidents fell for another reason, such as a new crossing guard, the lower limit did nothing and copying it would not help.",
+  "trap": 0,
+  "trapWhy": "Towns with fewer accidents could still benefit. What the argument needs is that the limit caused the drop."
+ },
+ {
+  "id": "bank-af-standing-desks",
+  "topic": "chain of causes",
+  "difficulty": 5,
+  "passage": "A study found that people who use standing desks report less back pain. So our company should buy standing desks to reduce sick days.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Standing desks are more comfortable than sitting desks.",
+   "Back pain causes a meaningful share of the company's sick days.",
+   "The study was paid for by a desk maker.",
+   "Most employees work from home."
+  ],
+  "right": 1,
+  "why": "The argument goes from less back pain to fewer sick days. That link only holds if back pain is behind some of the sick days now.",
+  "trap": 0,
+  "trapWhy": "Comfort is not the link. The chain runs through back pain, so back pain must cause some sick days."
+ },
+ {
+  "id": "bank-af-podcast-ads",
+  "topic": "value",
+  "difficulty": 5,
+  "passage": "Our ads on podcast A brought 400 sign-ups and our ads on podcast B brought 100. So podcast A is the better place to spend our ad money.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Podcast A has more listeners than podcast B.",
+   "Podcast B's host is less popular.",
+   "Podcast A's ads did not cost so much more that each sign-up there was more expensive than on B.",
+   "The ads ran in different months."
+  ],
+  "right": 2,
+  "why": "If A cost ten times as much, each sign-up on A would cost more than on B. Better place to spend money means cost per sign-up, which the argument never checks.",
+  "trap": 0,
+  "trapWhy": "More listeners alone does not matter. What matters is the cost of each sign-up."
+ },
+ {
+  "id": "bank-af-good-grades",
+  "topic": "transfer",
+  "difficulty": 1,
+  "passage": "Mia always gets the best grades in her class, so she will be the best at the new job.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Mia wants the job more than the others do.",
+   "The skills that earn good grades are the skills the job needs.",
+   "Mia's class was large.",
+   "The job pays well."
+  ],
+  "right": 1,
+  "why": "Grades predict job performance only if the same skills count in both places. Many jobs need skills school never grades.",
+  "trap": 0,
+  "trapWhy": "Wanting the job is not part of the reasoning. The argument rests on grades carrying over."
+ },
+ {
+  "id": "bank-af-few-complaints",
+  "topic": "silence",
+  "difficulty": 3,
+  "passage": "Few customers complain about our delivery times, so our delivery times are fine.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Our delivery times are faster than our competitors'.",
+   "Delivery times have not changed this year.",
+   "Customers who are unhappy with delivery times would tell us rather than quietly leave.",
+   "Most customers order more than once."
+  ],
+  "right": 2,
+  "why": "Few complaints mean few problems only if unhappy customers speak up. If they just stop ordering, silence hides the problem.",
+  "trap": 0,
+  "trapWhy": "The argument does not compare with competitors. It reads silence as satisfaction."
+ },
+ {
+  "id": "bank-af-houseplants",
+  "topic": "cause",
+  "difficulty": 2,
+  "passage": "Leo's houseplants died while he was away for two weeks. He should get self-watering pots.",
+  "ask": "Which of these does the argument assume?",
+  "options": [
+   "Self-watering pots are cheap.",
+   "Leo travels often.",
+   "The plants died because they were not watered.",
+   "The plants were in direct sun."
+  ],
+  "right": 2,
+  "why": "Self-watering pots only fix a lack of water. If the plants died from cold or pests, the pots would not help.",
+  "trap": 0,
+  "trapWhy": "Price matters for buying, not for whether the pots fix the problem."
+ }
+]

@@ -1,0 +1,9 @@
+.nim-heaps { display: grid; gap: var(--space-sm); }
+.nim-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.nim-row > span { width: 64px; font-weight: 600; }
+@media (max-width: 640px) { .nim-row > span { width: 100%; } }
+.nim-dot { width: 44px; height: 44px; padding: 0; border: var(--border-input) solid var(--color-navy); border-radius: 50%; background: var(--color-mustard); cursor: pointer; }
+.nim-dot:global(.taken) { background: var(--color-paper); }
+span.nim-dot { display: inline-block; cursor: default; }
+.nim-dot:global(.lit) { box-shadow: 0 0 0 3px var(--color-red); }
+.nim-block { display: inline-flex; gap: 4px; margin-right: 8px; }

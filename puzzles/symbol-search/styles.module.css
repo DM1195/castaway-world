@@ -1,0 +1,9 @@
+.glyph { width: 32px; height: 32px; }
+.glyph circle { fill: var(--color-navy-20); }
+.glyph line { stroke: var(--color-navy); stroke-width: 2.5; stroke-linecap: round; }
+.symbol-targets { display: flex; align-items: center; gap: var(--space-xs); padding: var(--space-xs) var(--space-sm); border: var(--border-input) solid var(--color-navy); width: fit-content; }
+.symbol-row { display: grid; grid-template-columns: 20px minmax(0, 1fr) 52px 52px; align-items: center; gap: var(--space-xs); padding: var(--space-xs) 0; border-bottom: var(--border-row) solid var(--color-navy-20); }
+.symbol-row > span { width: auto; font-weight: 600; }
+.symbol-group { display: flex; flex: 1; min-width: 0; gap: 2px; }
+.symbol-row :global(.btn) { min-height: 44px; padding: 0; }
+@media (max-width: 680px) { .glyph { width: 28px; height: 28px; } }

@@ -1,0 +1,8 @@
+.paper-steps { display: flex; flex-wrap: wrap; gap: var(--space-md); }
+.paper-steps figure { margin: 0; display: grid; justify-items: center; gap: var(--space-xs); max-width: 120px; font-size: var(--size-label); text-align: center; }
+.paper-svg { width: 96px; height: 96px; }
+.paper-ghost { fill: none; stroke: var(--color-navy-40); stroke-width: 1; stroke-dasharray: 4 3; }
+.paper-sheet { fill: var(--color-paper); stroke: var(--color-navy); stroke-width: 2; }
+.paper-moving { fill: var(--color-mustard-light); stroke: var(--color-navy); stroke-width: 2; }
+.paper-fold { stroke: var(--color-red); stroke-width: 2; stroke-dasharray: 6 4; }
+.paper-hole { fill: var(--color-navy); }

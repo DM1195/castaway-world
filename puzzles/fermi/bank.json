@@ -1,0 +1,362 @@
+[
+ {
+  "id": "bank-everest",
+  "question": "How tall is Mount Everest above sea level, in meters?",
+  "answer": 8849,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Everest"
+ },
+ {
+  "id": "bank-nile",
+  "question": "How long is the Nile river, in kilometers?",
+  "answer": 7088,
+  "unit": "km",
+  "topic": "geography",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nile"
+ },
+ {
+  "id": "bank-moon-distance",
+  "question": "What is the average distance from the Earth to the Moon, in kilometers?",
+  "answer": 384399,
+  "unit": "km",
+  "topic": "space",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lunar_distance"
+ },
+ {
+  "id": "bank-sound-air",
+  "question": "How fast does sound travel in dry air at 20 degrees Celsius, in meters per second?",
+  "answer": 343,
+  "unit": "m/s",
+  "topic": "science",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Speed_of_sound"
+ },
+ {
+  "id": "bank-earth-circumference",
+  "question": "What is the Earth's circumference at the equator, in kilometers?",
+  "answer": 40075,
+  "unit": "km",
+  "topic": "geography",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Earth"
+ },
+ {
+  "id": "bank-bones",
+  "question": "How many bones are in a typical adult human skeleton?",
+  "answer": 206,
+  "unit": "bones",
+  "topic": "science",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Human_skeleton"
+ },
+ {
+  "id": "bank-eiffel",
+  "question": "How tall is the Eiffel Tower, in meters?",
+  "answer": 330,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+ },
+ {
+  "id": "bank-piano-keys",
+  "question": "How many keys does a standard modern piano have?",
+  "answer": 88,
+  "unit": "keys",
+  "topic": "culture",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Piano"
+ },
+ {
+  "id": "bank-australia-area",
+  "question": "What is the land area of Australia, in square kilometers?",
+  "answer": 7688287,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Australia"
+ },
+ {
+  "id": "bank-mariana",
+  "question": "How deep is the deepest known point of the Mariana Trench, in meters?",
+  "answer": 10935,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mariana_Trench"
+ },
+ {
+  "id": "bank-au",
+  "question": "What is the average distance from the Earth to the Sun, in kilometers?",
+  "answer": 149597871,
+  "unit": "km",
+  "topic": "space",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Astronomical_unit"
+ },
+ {
+  "id": "bank-un-members",
+  "question": "How many member states does the United Nations have?",
+  "answer": 193,
+  "unit": "states",
+  "topic": "world",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
+ },
+ {
+  "id": "bank-great-wall",
+  "question": "How long is the Great Wall of China counting all its branches, in kilometers?",
+  "answer": 21196,
+  "unit": "km",
+  "topic": "places",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+ },
+ {
+  "id": "bank-burj",
+  "question": "How tall is the Burj Khalifa, in meters?",
+  "answer": 828,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+ },
+ {
+  "id": "bank-golden-gate",
+  "question": "How long is the Golden Gate Bridge in total, in meters?",
+  "answer": 2737,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+ },
+ {
+  "id": "bank-us-house",
+  "question": "How many voting seats does the United States House of Representatives have?",
+  "answer": 435,
+  "unit": "seats",
+  "topic": "world",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives"
+ },
+ {
+  "id": "bank-liberty",
+  "question": "How tall is the Statue of Liberty from the ground to the tip of the torch, in meters?",
+  "answer": 93,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+ },
+ {
+  "id": "bank-panama",
+  "question": "How long is the Panama Canal, in kilometers?",
+  "answer": 82,
+  "unit": "km",
+  "topic": "places",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Panama_Canal"
+ },
+ {
+  "id": "bank-baikal",
+  "question": "What is the maximum depth of Lake Baikal, in meters?",
+  "answer": 1642,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Baikal"
+ },
+ {
+  "id": "bank-pacific",
+  "question": "What is the area of the Pacific Ocean, in square kilometers?",
+  "answer": 165250000,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+ },
+ {
+  "id": "bank-angel-falls",
+  "question": "How tall is Angel Falls, in meters?",
+  "answer": 979,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Angel_Falls"
+ },
+ {
+  "id": "bank-mona-lisa",
+  "question": "How tall is the Mona Lisa painting, in centimeters?",
+  "answer": 77,
+  "unit": "cm",
+  "topic": "culture",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mona_Lisa"
+ },
+ {
+  "id": "bank-channel-tunnel",
+  "question": "How long is the Channel Tunnel between England and France, in kilometers?",
+  "answer": 50.46,
+  "unit": "km",
+  "topic": "places",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Channel_Tunnel"
+ },
+ {
+  "id": "bank-denver",
+  "question": "What is the elevation of Denver, Colorado, in meters?",
+  "answer": 1609,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Denver"
+ },
+ {
+  "id": "bank-horseshoe-falls",
+  "question": "How tall is the Horseshoe Falls at Niagara, in meters?",
+  "answer": 57,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Niagara_Falls"
+ },
+ {
+  "id": "bank-earth-mass",
+  "question": "What is the mass of the Earth, in kilograms?",
+  "answer": 5.972e+24,
+  "unit": "kg",
+  "topic": "space",
+  "difficulty": 5,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Earth"
+ },
+ {
+  "id": "bank-sun-surface",
+  "question": "What is the temperature of the Sun's surface (photosphere), in kelvin?",
+  "answer": 5772,
+  "unit": "K",
+  "topic": "space",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sun"
+ },
+ {
+  "id": "bank-universe-age",
+  "question": "How old is the universe, in years?",
+  "answer": 13787000000.0,
+  "unit": "years",
+  "topic": "space",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Age_of_the_universe"
+ },
+ {
+  "id": "bank-sahara",
+  "question": "What is the area of the Sahara desert, in square kilometers?",
+  "answer": 9200000,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sahara"
+ },
+ {
+  "id": "bank-greenland",
+  "question": "What is the area of Greenland, in square kilometers?",
+  "answer": 2166086,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Greenland"
+ },
+ {
+  "id": "bank-superior",
+  "question": "What is the surface area of Lake Superior, in square kilometers?",
+  "answer": 82100,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior"
+ },
+ {
+  "id": "bank-empire-state",
+  "question": "How tall is the Empire State Building to its roof, in meters?",
+  "answer": 381,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Empire_State_Building"
+ },
+ {
+  "id": "bank-titanic-length",
+  "question": "How long was the RMS Titanic, in meters?",
+  "answer": 269.1,
+  "unit": "m",
+  "topic": "history",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
+ },
+ {
+  "id": "bank-kilimanjaro",
+  "question": "How tall is Mount Kilimanjaro, in meters?",
+  "answer": 5895,
+  "unit": "m",
+  "topic": "geography",
+  "difficulty": 2,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+ },
+ {
+  "id": "bank-light-year",
+  "question": "How far is one light-year, in kilometers?",
+  "answer": 9460000000000.0,
+  "unit": "km",
+  "topic": "space",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Light-year"
+ },
+ {
+  "id": "bank-grand-canyon",
+  "question": "How long is the Grand Canyon, in kilometers?",
+  "answer": 446,
+  "unit": "km",
+  "topic": "geography",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Canyon"
+ },
+ {
+  "id": "bank-hoover",
+  "question": "How tall is the Hoover Dam, in meters?",
+  "answer": 221.4,
+  "unit": "m",
+  "topic": "places",
+  "difficulty": 4,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hoover_Dam"
+ },
+ {
+  "id": "bank-danube",
+  "question": "How long is the Danube river, in kilometers?",
+  "answer": 2850,
+  "unit": "km",
+  "topic": "geography",
+  "difficulty": 3,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Danube"
+ },
+ {
+  "id": "bank-caspian",
+  "question": "What is the surface area of the Caspian Sea, in square kilometers?",
+  "answer": 371000,
+  "unit": "km2",
+  "topic": "geography",
+  "difficulty": 5,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Caspian_Sea"
+ },
+ {
+  "id": "bank-marathon",
+  "question": "How long is an Olympic marathon, in kilometers?",
+  "answer": 42.195,
+  "unit": "km",
+  "topic": "culture",
+  "difficulty": 1,
+  "sourceUrl": "https://en.wikipedia.org/wiki/Marathon"
+ }
+]

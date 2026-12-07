@@ -1,0 +1,2 @@
+ALTER TABLE "spending" ADD COLUMN "project" text;--> statement-breakpoint
+CREATE UNIQUE INDEX "spending_one_building" ON "spending" USING btree ("project","reason","resource") WHERE "spending"."project" is not null;

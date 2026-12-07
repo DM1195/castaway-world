@@ -1,0 +1,104 @@
+[
+ {
+  "id": "bank-wi-every-email-took-exactly",
+  "topic": "work",
+  "difficulty": 1,
+  "scenario": "What if every email took exactly one day to arrive?"
+ },
+ {
+  "id": "bank-wi-nobody-were-allowed-to",
+  "topic": "work",
+  "difficulty": 2,
+  "scenario": "What if nobody were allowed to work more than four hours a day?"
+ },
+ {
+  "id": "bank-wi-every-salary-at-every",
+  "topic": "work",
+  "difficulty": 3,
+  "scenario": "What if every salary at every company were public?"
+ },
+ {
+  "id": "bank-wi-it-rained-every-afternoon",
+  "topic": "daily life",
+  "difficulty": 1,
+  "scenario": "What if it rained every afternoon at three o'clock, everywhere?"
+ },
+ {
+  "id": "bank-wi-people-needed-only-two",
+  "topic": "daily life",
+  "difficulty": 3,
+  "scenario": "What if people needed only two hours of sleep a night and felt fine?"
+ },
+ {
+  "id": "bank-wi-cash-disappeared-overnight-and",
+  "topic": "money",
+  "difficulty": 2,
+  "scenario": "What if cash disappeared overnight and every payment had to be digital?"
+ },
+ {
+  "id": "bank-wi-every-product-sold-had",
+  "topic": "money",
+  "difficulty": 4,
+  "scenario": "What if every product sold had to last at least twenty years?"
+ },
+ {
+  "id": "bank-wi-each-person-could-own",
+  "topic": "daily life",
+  "difficulty": 3,
+  "scenario": "What if each person could own at most 100 things?"
+ },
+ {
+  "id": "bank-wi-every-meeting-had-to",
+  "topic": "work",
+  "difficulty": 1,
+  "scenario": "What if every meeting had to be held standing up, outdoors?"
+ },
+ {
+  "id": "bank-wi-no-car-could-go",
+  "topic": "cities",
+  "difficulty": 2,
+  "scenario": "What if no car could go faster than 30 km/h?"
+ },
+ {
+  "id": "bank-wi-everyone-retired-at-40",
+  "topic": "work",
+  "difficulty": 5,
+  "scenario": "What if everyone retired at 40 and went back to work at 70?"
+ },
+ {
+  "id": "bank-wi-every-city-made-all",
+  "topic": "cities",
+  "difficulty": 2,
+  "scenario": "What if every city made all public transport free?"
+ },
+ {
+  "id": "bank-wi-nobody-could-use-a",
+  "topic": "daily life",
+  "difficulty": 2,
+  "scenario": "What if nobody could use a phone before noon?"
+ },
+ {
+  "id": "bank-wi-all-advertising-were-banned",
+  "topic": "money",
+  "difficulty": 4,
+  "scenario": "What if all advertising were banned?"
+ },
+ {
+  "id": "bank-wi-every-person-had-to",
+  "topic": "work",
+  "difficulty": 4,
+  "scenario": "What if every person had to change careers every ten years?"
+ },
+ {
+  "id": "bank-wi-food-could-be-printed",
+  "topic": "daily life",
+  "difficulty": 5,
+  "scenario": "What if food could be printed at home from a few powders?"
+ },
+ {
+  "id": "bank-wi-every-shop-had-to",
+  "topic": "cities",
+  "difficulty": 3,
+  "scenario": "What if every shop had to close by 6 p.m.?"
+ }
+]

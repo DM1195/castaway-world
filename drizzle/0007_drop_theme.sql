@@ -1,0 +1,1 @@
+ALTER TABLE "owner_settings" DROP COLUMN "theme";

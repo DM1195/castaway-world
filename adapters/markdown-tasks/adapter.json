@@ -1,0 +1,1 @@
+{"label": "Markdown tasks", "description": "Reads checkboxes in markdown notes (Obsidian or plain files) as tasks. Read-only.", "run": "node adapters/markdown-tasks/sync.mts /path/to/your-notes-folder"}
